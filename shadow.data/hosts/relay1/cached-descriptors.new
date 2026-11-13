@@ -1,0 +1,744 @@
+@downloaded-at 2000-01-01 00:03:18
+@source "100.0.0.1"
+router relay3 11.0.0.7 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABvq0AYOKPmccmdpjzTRI4L+DNydmQXb42uUJSp62Olty9cwcAQAgBAB6vTVW
+T0p06DDxyjCrsBb99fpy8S+TGrK0EaRKunNBL91ZIuLmKxaKg4OlqwRGsH7xBubY
+g7SXGRoNeWLokTUZMZOCiORaaemGVUqJxkhmdso+H9F2V10C7O7yUAmbXQE=
+-----END ED25519 CERT-----
+master-key-ed25519 er01Vk9KdOgw8cowq7AW/fX6cvEvkxqytBGkSrpzQS8
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:01:01
+fingerprint 3BAE AC8E 24C8 7B4E 5364 8483 7B67 9664 87A9 3214
+uptime 0
+bandwidth 1024000 1024000 0
+extra-info-digest 51BA36129A9CBDB1AF7A8B71FC6F740B51825D90 Nt2BNsGNv6dg8KB1JDXl5El2XaY/lxpixQVlOsqYS0k
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAL5ymZpbdP9uzqZaylo5wyXeieLMv5LtHs1EycTldsT7Pe9uL/+GgqxY
+Q/06y25fxX6cd8/RTKNPKA5dLhJTIXC0W1WfliyCWIDZ1u4/TM2fXRKBe6qdqtYz
+/zQnPPRkyoULuhqFSr1he/EodPNnX9cW0ghSdqGR13F6zHtaNlTpAgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBANPnEi2/MekHx9UUQJNtwkcMJ9G4BiU1h7oTlYuNwN4EkE9Ppk6XXTcc
+V8McK6DZ7C+Z9HjgEhXyQCju8VEwKmp2ZtOEPSNDDvCXK9tl/Dqk+O31INK6SljA
+clQ70AMmpZBXLxr6UV9A4T4aAgPhPPZCQtxmYHGtofTWpogcJj7XAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+kpGHVP9o7/FhGFgbhqpbo14FuKZvudxA828vufTzZPTjTD8pzfO/amtMoyPi5c9V
+bmHCyEhDEMmSdIYaShH11xE89hzHXYdX1+ZtNSPPEcCa0m7mL7be1sbFM2JRkUCf
+p7yke9unD3bJtnDMjTiVZSUS2Lb3SOsJ3rWYxn7hMLc=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZAXq9NVZPSnToMPHKMKuwFv31+nLxL5MasrQRpEq6c0EvAD2NnHUKoVaS
+kELWCTosF/z59OiwtDIxUKFILREFWDDI6pCeaJJqPQMaYlFCdHCyAJP11pkJvkJf
+QSF93j0b8gg=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key 87Qi09RLyBWKE85kt6+C8mJBm92626qdXubj2w+29AM
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 YzSleFq09ZW1eYo3TR0kCS68JbuXPGAklouIAk78mCpUhP4UR/lL+McNqi8eVjS+LOrEhxCrtVL4wGcNDUoTDg
+router-signature
+-----BEGIN SIGNATURE-----
+Hk6hDlkcPYb3UEGBrs/eWJ7wHRZuep/t5JQfey7JYYdn+07r3xneT6YwRSYcdrkV
+0FTHlnQozrp+7zuz69QnKjGhS42AxOFYIvG+HaiLk+gL7eyowRZSBrLo00E7tfJm
+qLBnLbjyP1Jr96ZHkdUk3EON9BRZzBMZ9Bx2FgmI3jk=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:03:18
+@source "100.0.0.1"
+router exit1 11.0.0.2 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJAU5w7PVjkAdtENLcQbmsXFrV2tTUeg/TLio/6AmpM+J9AQAgBAA59+WT
+l02ow02hNEnwmJU7XpQDBMsqXhnToYkzMmkjyuz1vpHqOF4KfwXeMkSJNT7D4j3K
+xGzWzjDqZVWRjCT2mlsZ4lHZL82UQpHgP0n+yAMXqD3ymd5aGNgBqnjewwo=
+-----END ED25519 CERT-----
+master-key-ed25519 Offlk5dNqMNNoTRJ8JiVO16UAwTLKl4Z06GJMzJpI8o
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:01:01
+fingerprint 0A9B 1B20 7FD1 3A6F 117F 95CA FA35 8EEE 2234 F19A
+uptime 0
+bandwidth 1024000 1024000 0
+extra-info-digest 641F1DB55EF7166AB7D988CA49220FCD3D017222 OFrDcqvFdaXhXs8pLbBJixbcKIGFrwmYoAZQQiCvw/w
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAKMBEqOxOGoCoKSlqWu7yLjfMuTHy8EAPZAau5BFOVU4ITcXaEtCq3+1
+aWwdPg+Oraqq52DAO3YOgXWB5ik9KIyImQ+N5Zb+V7WVIJIpacT5aILUw2U/l/fy
+4utuSVmF6IU+92Kb7yNyACPlDqsRSCUZEhkMH5WHKLM6n78uh8I1AgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBANYeYLdX8DDHN55pgsI5NkZ3It15/fXrIzI7R8/azj3CyirzYU3FFHnj
+9U9wfrNCVGAb2r9wHMUQe+3u2ec3lnIima9jfcvW1XKHrR/xllT0kn8N+bkU9IBs
+GDkXz+2WbzjbYb5MdDwMZGLA2f9o7whNH3yUsk4j97gtyREyqEMxAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+J7apL9TvEk/31Syh0KkuZtuZzdG1iI54TwvBi/5mZr9u5CBaVTGoLBjyCAW0ur6+
+3gOj8h77Z9gcKlfKpK/emVjw4TKjXrbNy4hA5Bv6Vr58K5KE7asjUakUlPE69Rs/
++CSQZ7STpaJ7ecbUJ9lR3ZBSQ+NFWYWXcDNn5Qa+QhI=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZATn35ZOXTajDTaE0SfCYlTtelAMEyypeGdOhiTMyaSPKADXwNsF8FYab
+OeVyZB29XSu5qgq77Lyq2pKKdLd8iUsiNXPzyD4Q9gvwEbtEDKbsjRrzRmSx73ra
+OWmhx0k9agk=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key LkoRqLktUp8SScCR4WNL6uNXzM6AFZadu0rAlHLtqQ4
+accept *:*
+tunnelled-dir-server
+router-sig-ed25519 lWqjTAHe4fZA7h6NT6nyEbbYG4dGi3UOchBQECbE1Oxrkk8deAF2fwDYfqHjEU/SshxJ0GSjICNWonzrzHeqCQ
+router-signature
+-----BEGIN SIGNATURE-----
+xc/tJnXNuAT4qN0ZcTZCC95V3UHN3ov6q0hCeUWEJGAtM/VM4BnbEs1D+BsCVlNZ
+UxamuB5oJDXUaanKzPELjnmeexekV4mpPxwWZ9skJJ/iw1e40WghuXxpS0TEBW0N
+WBSo9R8KlQgGstRyNm2B/MPVotRLxVKri7mDe5PtrkA=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:03:18
+@source "100.0.0.1"
+router relay2 11.0.0.6 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJAcIb76fQVLQRMrVFD215BRWWyQnswj/7nbwW7ugEO70jAQAgBABylqBV
+M7lNZ/EWw1wWKA5Xn+n6wMi/AZ8Zn3+zqi1MXWAESqRDGrZ1gi++vnQZAX/oYdcf
+xbylrgGjEyc1xG09P5Bm+TBdsnS/xUta1qvhkrDibmTX+HeXTz7sQpME0wE=
+-----END ED25519 CERT-----
+master-key-ed25519 cpagVTO5TWfxFsNcFigOV5/p+sDIvwGfGZ9/s6otTF0
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:01:01
+fingerprint FF19 7204 099F A0E5 07FA 46D4 1FED 97D3 337B 4BAA
+uptime 0
+bandwidth 1024000 1024000 0
+extra-info-digest 10F361838FA6E572F503A7070084D834745673B5 4Gk3T6Xte24iQ2rnC/zYJ7DqX11ngVNtijXBxmdwfoc
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBANhIFnIt07BI5N/YHoB33Vym2bOYxQiEiOFAnC0OAU6WieCyw2TMgYHW
+tTDyAsWRfqbGC8UAEtb4JDVSZONC5zBWxXJENLhC0oMQXSG9jmhsIUe6Cf/CV6fr
+/yBbK+Fq7BQQNHJLWlkRoDo/wpHT8ws3eaK0q4/2CBs9odZmTwy3AgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAJ+UusQi5cj94xqi3gS63ftsxGZATH2kbzG2CpYOT2KD4Jt/Yn6znOaL
+N5/hw4kG8mzP5oXNCUZKbgnxERnIdGKHuVvB+zH63KJWm6CaYkSwIdQyFJTpx7/a
+TUABxouPeDyV2r1JYoKxF5JvBhJLth/BO7r9D135ZJK32l0nLGCdAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+XPuAaezzd8lAPgOVh9pOr0h5ZuVB3BEMe1Dq+k6N4P9FBYMqOdHElsm04oWAl+6e
+xAPRfatvYcceoLJnQ1pp7YVqYLEds9Z7Da3dvEfYuimmw1UwmqqTleigO5q5JO3Y
+sOEivHeNupevxKY4kEzFLOJ/UqInKi6JYnBIxSnKngc=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZAXKWoFUzuU1n8RbDXBYoDlef6frAyL8Bnxmff7OqLUxdAEHVHqDRBHIa
+oEwOcxLcRIcJ1bH/+tuqHeK7Ls7eN9xZbgAHYg4Os4NY/xyxdh07+vLqUxRD47EU
+h+DnMyETBAY=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key BLE0tslPVRT15mf2NZ5dh2RX+HkyVxLNw93ofv1x0V4
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 W9S1PixPjaELTqWsjp/6GkLuQWUQSSIuM+5jT00/BBWCRl+eFPCTxJYe64k8Hj7/OWZ1AcIW0TrSTUZI0LGIAg
+router-signature
+-----BEGIN SIGNATURE-----
+EsaA+kzbG4rOxKkeuYQTT75JdlFJQhkLVHTmSWBBMOLxvzjVuBD62CPurTHMq4EQ
+YTvahTC+hyGLT1DGce9iUXd7Uq+DGEocnj63q3vJgggVP/unt/fZVoaREv5TdRhf
+u3oJvSBSEIwBbnbnkap3zmkXcOru9f94lbPjtuPrbcw=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:03:18
+@source "100.0.0.1"
+router 4uthority 100.0.0.1 9111 0 9112
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJAevgPj0ZSHePGaJcJtbf9JdVFAA5qiHIZDd8ShPCDx25AQAgBADCkRAh
+ypZAfsMEFJ9b6YtAxzRXOEWb6998yxT+XqHI5HiXycYqIQyBb0tQY3AyIAhdRziP
+pD75G05TyTtzTUCfuQquKfbeGk+exLyXUidWaBB50G9CQn1xbP9RkJK+cAU=
+-----END ED25519 CERT-----
+master-key-ed25519 wpEQIcqWQH7DBBSfW+mLQMc0VzhFm+vffMsU/l6hyOQ
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:01:02
+fingerprint A52C A5B5 6C64 D864 F6AE 43E5 6F29 ACBD 5706 DDA1
+uptime 60
+bandwidth 1024000 1024000 484
+extra-info-digest E57AA6E4160C38100B70470110EA5385F1AC6185 201YdeGVLyc0Z1EVv3k7NOGeBmYOSvBns4rzOjVNDVs
+caches-extra-info
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBALKXgY48QW6VcZ7Bie6VHC/m2fmQQT1I5lYSzxdhUyyIiJN9VIn0ZBDt
+T15eosgDJj1XkODrLx3tys/djH694q8oPF4SButhykjdmqLMz00AN5vL/h3/bf5h
+eNGdB8qnN/rdb8SLERgLPX7eoZrtvNEmndR3oDSXLqTy2FkRIMaHAgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAMMj/mANiyJvOiPVUulx2RNiyKYJIslDTSw89lInTKcZ1jff27TGekyK
++hXzq0xZ7XA5BAj9kA0vtkjr4NKlgi7zDRTCOwRBIynojdOiaVWiho+y4lxc2adb
+76pLQxpM1+PjNjgoqKEYDWg3qdf7F0e3yoIwr9u2DEVC0FkyQtULAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+X9aQ6LTw9yz9xbIXLVcSvPCoiSJQFkia4Uhe/7aSWeiktVk4sQUfHLbVP4yfV1Bm
+DCd4bBgiXQsZzRG2inRQ7DWhu4if9i4MtihdwSPTuFU/6N9EmsCADEUkTbDvSplv
+32GRvlupJLXyGp1JSeQHrof+MSDyfmEV951rURAXuzc=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 1
+-----BEGIN ED25519 CERT-----
+AQoABAXZAcKRECHKlkB+wwQUn1vpi0DHNFc4RZvr33zLFP5eocjkALj7dEYqBwTr
+2wwUuMXKdAs2xxn6H7PxUzJUnXc9cATfq8fHEFbwxOOc/15YcN/jNAAwrkLzvM2t
+btKCp8ribgQ=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key Hrs7mcdzKPFaQxupvHtAkBe2lWWHznX/JZSMAQlJ9SY
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 n2pYL3cgjYV/wh3ey3pL7gUiQ00PYAPulk9vGj1hAPBZS4sltuQx7heIlntT2QKwGw9XkPXjk164C+ygtRakCA
+router-signature
+-----BEGIN SIGNATURE-----
+P7Yr+M6BxcxXgfYjKqIUF3FuRL5wSJIEsss1rRCK0n8mIT/r8HtEB3ZEb7qgKVWY
+lxh4iB0eJTvPCigzE3WDgtzcx/XlpCbl4zuhkwG/9kfRkSNX5ceycixo3pxS00sx
+4jeqer3Y5VOrISdTwYG5hhSe+E/k6pV4erOcHnWVclE=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:03:18
+@source "100.0.0.1"
+router relay4 11.0.0.8 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABvq0AW3lQtfrJADcAmeTp8WDTJhXoIoN74pv3vOk42aqxKekAQAgBABZs73o
+8hV3MWt/fB+GOBiFeJ8rLGgxAL6GheptKMZsaUOyHu6HwVMYQtBdmFRcIkkBGafh
+Tm0ud5vMdzXzu0XzZ9AKFU28POxe8Ueat9leZEbaDRQPFMC3P54/Ak44ngY=
+-----END ED25519 CERT-----
+master-key-ed25519 WbO96PIVdzFrf3wfhjgYhXifKyxoMQC+hoXqbSjGbGk
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:01:01
+fingerprint 7073 525D 6A7B 97E4 708C E8B7 12BA F210 49A7 2168
+uptime 0
+bandwidth 1024000 1024000 0
+extra-info-digest F588CDF31C7B2BC35A7FAE54EF64DA9FA2BF5AE4 fh3tqdVt8SGjRHf3Hu5CGUHiS1qr1M3JbAZlFVYYUJI
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAKdllZTYd2mYdKLjz6sLFQBeVcBmA5HbV/Y0FWTBKfiFZZc84Y33arT/
+wQAkSD/Ccl8dZHRRV4rvWV/CCt1jDhwItzx0VR8AGCulrcdFKzmAk28c+KGEFvyy
+8tm46dkWmoFclX2m1iLwdb9HhgSQ2PcmV9HOeWs5oH3CBeukabPBAgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBALRvS4YLW9b0gK4xEqLgblGbGroxondl5lMrPqEVzASUwsH+R0v5PJrn
+u816y1yITWTznOa8la49CDdeLZbHZ2l1mM2wotF9byQ6U5q+mUrvRukFNoaP8xv+
+itleNVo3nX7Xh3QZjTzfzC7ZqL5cEDQ22fXaUMmeB9B+sO4oBcO5AgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+gJSYFT0c9ElVRUDvZmhjfPlSL+6CPv1c5fYLXKtSek5N+bABg+ldh5IDz6e9gyge
+jI2Ju8d9Bya6iuiAXCG1HlI+1oBXZd9aHY6DhN08WN6OD7hpffghodbeTzI39OKK
+ItKGL3+pxyPwO4HIZ2nu7eVszK0rOAzoZf9aq/2bDgk=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZAVmzvejyFXcxa398H4Y4GIV4nyssaDEAvoaF6m0oxmxpAGtEu7zt8hlU
+7S2J5vQq9mX0lbjeSa0Zz0d6eqSHzYxd3I7i3iFm2PHiJWnEDMGi6gFRbQvGsCz0
+p9Y8dWHQfgU=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key yePzuifG9QwqblX32M8VvIdGAWcg59DXCFU9GwVSXXc
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 k1XFpjB8rnb4wyNzysQw/x8kgpr1pgnyu1mr3UZTmNW5YHeVkH9yDXQ4SAi8Cjb44mHVUhFuyBrWrnsHaR19Cg
+router-signature
+-----BEGIN SIGNATURE-----
+RWGAMpqQyMTyHhrBTjN/8C30HNLE7HO9QpBdzhHQMh2zHRz/MtKA3WqQ5lZSkmiD
+ll7R4QzOO9jVgGjMzxknaelv32zMfzAsNaJUdiXswOYT4LRhNdMUOT1ImDmtIhyV
+GUsLi0i7FMyrheGovUgnkccE7qjxVLdm2l9EhTKas44=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:03:18
+@source "100.0.0.1"
+router relay1 11.0.0.5 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJARFBYXQy+HGPP2+NQFb3NHXYvDjrWXe9dttdAfRKtRcrAQAgBAARpBDy
+Xos8RcCoLNTKTU8tnYm8NddC0Vf7JQPHpUVw3qlJQuX7t+jBEEpbwyB3xW94WCbK
+bZ6RIXLcjupV8zlohw9ufJ9DrJ+LlP7KEr4Q6P/5+s0Kcfuek76JZN5BYQ4=
+-----END ED25519 CERT-----
+master-key-ed25519 EaQQ8l6LPEXAqCzUyk1PLZ2JvDXXQtFX+yUDx6VFcN4
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:01:01
+fingerprint 3FB0 BD78 27C7 60FE 7F9D D810 FCB1 0322 D63A B4CF
+uptime 0
+bandwidth 1024000 1024000 0
+extra-info-digest A1E7200E70DDF9DEA0CDADA3CF4B3F78B73D526C U8ko1CK26hlrHyfYp4qcIU6c36HJYVvbTi11CcbaHHU
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBALe0PFzORJZYzF8mInodyGpn5lf9pIlfaNP+xewsJrZN5O2dI7BKztdL
+N+jh8S5bS7szDZgbDKjN7vHkb1dG5j1rwVsLvS9CvKE7lTqG4jRb8xgjuiCanyN4
+hIVUfzE/ljXaszvg5l/IYcpLG81MRqL8LPFjTU9i9G66Old8xED9AgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAMtBWcGn6ynABkT9i9MNIXnrsIix1JkLVWFhA1XmoizyPjaoNhlN22AY
+VwqoE16wH8LINfe96mzNmAYo/DRKfHPGtlwnKLT3dA6lz9paBpym0SldrArBdmnS
+HD5E5uH/tBInlfvanpz7uUwVvwcZ1vGZkde1x53hXX5E1CyNbO4nAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+UfVWqE7/WS4hU2mAnH2BMgI5Hv4wmfypA1J4f7Lri3fCi7zilUPd+/bYVrIPSlMd
+vyxtidBfD6iYmKaJQRN4eTPZp6N9+mnj0ass/9q4gZipzLLJLhIZhBVeV8PpidO3
+Uk2VvMMbjV+P9V/9aYUPpB2TjzZSLMf0y6n5j9jS5ro=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZARGkEPJeizxFwKgs1MpNTy2dibw110LRV/slA8elRXDeACGLBi56aAfR
+fuSevrnvLvEvUGbBT/hxqMgUnrm0VTY+iWlwJY4vx5KQZ+Ev+tgug9V+clmqbUji
+NkAJb4taug0=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key GPvJNTjxtAjJdbf5uH/m6cS0MnUpOqxjVaqSpkrOv2E
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 HRy9VRW19+4fnOR6AVHZfMnHFc7/yn5Ybz5HiDKXtJU7LUTml2KeQEVpjNO0g6tGVhWzkPbe6QQ6DXECY0IbDw
+router-signature
+-----BEGIN SIGNATURE-----
+hNf1SU4RSBJHvrdG8CKtZ1E47jTrSlXBFkRphXxH7aWWy22tUfkhRpzEqy7XyLY2
+wgy0JAO3ThkgAZRP6FVx6QqXfwjdcZTMosR230m1NnJdaabT89PqXlCwMKjmZ0tk
++DG8Ols/aBchpKM10zZmRiadIoltJ+/MwPTsSNcq4lE=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:03:18
+@source "100.0.0.1"
+router exit2 11.0.0.3 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJAXkR2qsgWfRHfLr/dQlT3BNryy0hvjApH2bYdNMsJMN4AQAgBACmtqv6
+kEHATumBauH8hsJtV1NySF9V/zN0QoknkEOmK9lYUrr8jP8i/1xVHU3T9H6+W0+F
+G7XKYWM/k9KUPtcuETkn2qMKmeKrMyakjvjqMuDkO+4TNX8f/v5GqLJSeQ0=
+-----END ED25519 CERT-----
+master-key-ed25519 prar+pBBwE7pgWrh/IbCbVdTckhfVf8zdEKJJ5BDpis
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:01:01
+fingerprint 4EBB 385C 80A2 CA5D 671E 16F1 C722 FBFB 5F17 6891
+uptime 0
+bandwidth 1024000 1024000 0
+extra-info-digest 157DAB431CF2E74C7A9FAE7D61AF1741285C0E1E Mkt/apX8tnMJl0jgq8lTJETX4A48LZILn6w1SgIL0ok
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAMB46TlKOQc041Thg+OCo49HbAyYI/wuV+xzbPIDaWdEHKJJd/MA0lqO
+5EWRVT6eABxT5ErWC1GZrpZBzIYE4VrjHDg92l49PV8lvsZsxBgWDoZAniV9mzcK
+SMnEDEmFSHObToKnqv07gFRMLu6jI26RNuVUXC8lUHu61yTG75GTAgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBANDqQ+WoyvPoYH51Z0tUt0LT76NmAC4bmV4sRwnprc1+x3ddq5k3ZlV4
+nnKrBEUr30Lx16QDqm9OHdziLOfEjSzp+6w0Xtvy0IShdEtmWojb/Q3cv2lmuZOr
+1qAMPiFcT4xcOfm7FKJvz9RmpSw7pm2zaWy+XwBZCp6EPgedSwmjAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+IBl6R3euhkve2sY56OQNZwW3JHz0S8zAeQWWBFX7fQd072yK6Fd5aYGu6VjgYjJn
+c2iBZ7Twz63vwxM8ngnQGQFKkZhVg3c+AYgTnrql0EFSlDIQzirB+6SSbyQ7+jOv
+OMdngdk8kjgYFTLdtdaWTRcmRhqJrzLcZtCqqIoHb+w=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 1
+-----BEGIN ED25519 CERT-----
+AQoABAXZAaa2q/qQQcBO6YFq4fyGwm1XU3JIX1X/M3RCiSeQQ6YrAFn/E8x8oL3r
+HNjz7PWZ7/Zhs7pgqIJ7XjXSb20IC8OXXt5bVQEqtDSl38iNQBo1qJa+j6nt2pu4
+4J/JLFshgQI=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key wJwH4+QGtnCkzOBV6FjH/ts2Wdf0xxDnPxTAANkz3h0
+accept *:*
+tunnelled-dir-server
+router-sig-ed25519 8ygW6nNVZiEvvw86XFcJw+J5HgBH+KLm8t4rxj5X85eHTE8pboG+zzJ/oUArBOwevHyvofAsi6phI2+PToGjBw
+router-signature
+-----BEGIN SIGNATURE-----
+B7vjjCJOYmNm+Rv6TpHeqUcxfJUks52qpK/+ILWvQkny1iy0YC20PZPwO0d5XoV+
+3li8dBkaeO9QKrHNrq/5EigN+50iof4AlkwKz3u+8X2aWELaHQDsUUCs+NSi1Fhd
+dw1Wubgbx8TDd/4x2aD4AvTOLbo2JNbSCGYPajMqfCU=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:10:09
+@source "100.0.0.1"
+router exit1 11.0.0.2 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJAU5w7PVjkAdtENLcQbmsXFrV2tTUeg/TLio/6AmpM+J9AQAgBAA59+WT
+l02ow02hNEnwmJU7XpQDBMsqXhnToYkzMmkjyuz1vpHqOF4KfwXeMkSJNT7D4j3K
+xGzWzjDqZVWRjCT2mlsZ4lHZL82UQpHgP0n+yAMXqD3ymd5aGNgBqnjewwo=
+-----END ED25519 CERT-----
+master-key-ed25519 Offlk5dNqMNNoTRJ8JiVO16UAwTLKl4Z06GJMzJpI8o
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:03:32
+fingerprint 0A9B 1B20 7FD1 3A6F 117F 95CA FA35 8EEE 2234 F19A
+uptime 151
+bandwidth 1024000 1024000 107904
+extra-info-digest 72A3DE9D046E0A582510685FF69033EE45AE58BF apiVhnyxE0SvT+tw+7vhLrLqWLNzdHnZEWooWH5DHpg
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAKMBEqOxOGoCoKSlqWu7yLjfMuTHy8EAPZAau5BFOVU4ITcXaEtCq3+1
+aWwdPg+Oraqq52DAO3YOgXWB5ik9KIyImQ+N5Zb+V7WVIJIpacT5aILUw2U/l/fy
+4utuSVmF6IU+92Kb7yNyACPlDqsRSCUZEhkMH5WHKLM6n78uh8I1AgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBANYeYLdX8DDHN55pgsI5NkZ3It15/fXrIzI7R8/azj3CyirzYU3FFHnj
+9U9wfrNCVGAb2r9wHMUQe+3u2ec3lnIima9jfcvW1XKHrR/xllT0kn8N+bkU9IBs
+GDkXz+2WbzjbYb5MdDwMZGLA2f9o7whNH3yUsk4j97gtyREyqEMxAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+J7apL9TvEk/31Syh0KkuZtuZzdG1iI54TwvBi/5mZr9u5CBaVTGoLBjyCAW0ur6+
+3gOj8h77Z9gcKlfKpK/emVjw4TKjXrbNy4hA5Bv6Vr58K5KE7asjUakUlPE69Rs/
++CSQZ7STpaJ7ecbUJ9lR3ZBSQ+NFWYWXcDNn5Qa+QhI=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZATn35ZOXTajDTaE0SfCYlTtelAMEyypeGdOhiTMyaSPKADXwNsF8FYab
+OeVyZB29XSu5qgq77Lyq2pKKdLd8iUsiNXPzyD4Q9gvwEbtEDKbsjRrzRmSx73ra
+OWmhx0k9agk=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key LkoRqLktUp8SScCR4WNL6uNXzM6AFZadu0rAlHLtqQ4
+accept *:*
+tunnelled-dir-server
+router-sig-ed25519 udQBJww51r2rWkTQTI7YbLRci+4ICCaM95llpe+gntJnaB9/HpG+8OZQXprfF3ShXMpcFNcuajIWxme8mMyrDw
+router-signature
+-----BEGIN SIGNATURE-----
+TZjHrcQwLoRMQr+C/dSYmjmrtFRGTXf64qVemoe0AE9/pTktyI1I80Vyyh6bwi7i
+KMIE2vCXWYrtofTkFsH5/PerGYZTSkKBNiniGjGEBk+UEAIeV+Zg0Aq9DuUXzNTr
+ArFBCpx0by/B+xkS3ZNmoprFUCQ863IgsKvgPQZa7/Y=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:10:09
+@source "100.0.0.1"
+router relay3 11.0.0.7 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABvq0AYOKPmccmdpjzTRI4L+DNydmQXb42uUJSp62Olty9cwcAQAgBAB6vTVW
+T0p06DDxyjCrsBb99fpy8S+TGrK0EaRKunNBL91ZIuLmKxaKg4OlqwRGsH7xBubY
+g7SXGRoNeWLokTUZMZOCiORaaemGVUqJxkhmdso+H9F2V10C7O7yUAmbXQE=
+-----END ED25519 CERT-----
+master-key-ed25519 er01Vk9KdOgw8cowq7AW/fX6cvEvkxqytBGkSrpzQS8
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:03:31
+fingerprint 3BAE AC8E 24C8 7B4E 5364 8483 7B67 9664 87A9 3214
+uptime 150
+bandwidth 1024000 1024000 69753
+extra-info-digest C14D5CE787550CC93C1CF5882A89C5D7425BF545 ZlXfdcU4dgGmZbBHE9ubyEbDtiVqhuNSTWkIKRdx5KI
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAL5ymZpbdP9uzqZaylo5wyXeieLMv5LtHs1EycTldsT7Pe9uL/+GgqxY
+Q/06y25fxX6cd8/RTKNPKA5dLhJTIXC0W1WfliyCWIDZ1u4/TM2fXRKBe6qdqtYz
+/zQnPPRkyoULuhqFSr1he/EodPNnX9cW0ghSdqGR13F6zHtaNlTpAgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBANPnEi2/MekHx9UUQJNtwkcMJ9G4BiU1h7oTlYuNwN4EkE9Ppk6XXTcc
+V8McK6DZ7C+Z9HjgEhXyQCju8VEwKmp2ZtOEPSNDDvCXK9tl/Dqk+O31INK6SljA
+clQ70AMmpZBXLxr6UV9A4T4aAgPhPPZCQtxmYHGtofTWpogcJj7XAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+kpGHVP9o7/FhGFgbhqpbo14FuKZvudxA828vufTzZPTjTD8pzfO/amtMoyPi5c9V
+bmHCyEhDEMmSdIYaShH11xE89hzHXYdX1+ZtNSPPEcCa0m7mL7be1sbFM2JRkUCf
+p7yke9unD3bJtnDMjTiVZSUS2Lb3SOsJ3rWYxn7hMLc=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZAXq9NVZPSnToMPHKMKuwFv31+nLxL5MasrQRpEq6c0EvAD2NnHUKoVaS
+kELWCTosF/z59OiwtDIxUKFILREFWDDI6pCeaJJqPQMaYlFCdHCyAJP11pkJvkJf
+QSF93j0b8gg=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key 87Qi09RLyBWKE85kt6+C8mJBm92626qdXubj2w+29AM
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 joHxnRhROalElIV+PP7O6s9p6S7nb9IbBToRQ3gMGMT763XZTsu3geZbcsxalB418PHKfnYv2TwFe/sulvC0Ag
+router-signature
+-----BEGIN SIGNATURE-----
+uAhMm7egJCSXYYBOFEN15WqLSEptmbmlKoeOxCvsjKWV3YfQTPNCUgnV/WxWkut+
+ekP+9QyH0Tb19iAr7uiSESMnvRjXIwbQP1iNb652DpSjK2hI4xDpOHLPWgTlm6sY
+ZNDUOSltgb+vEqh8wHcGqdzpP9wS5NZqUSpEFAwccVM=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:10:09
+@source "100.0.0.1"
+router relay1 11.0.0.5 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJARFBYXQy+HGPP2+NQFb3NHXYvDjrWXe9dttdAfRKtRcrAQAgBAARpBDy
+Xos8RcCoLNTKTU8tnYm8NddC0Vf7JQPHpUVw3qlJQuX7t+jBEEpbwyB3xW94WCbK
+bZ6RIXLcjupV8zlohw9ufJ9DrJ+LlP7KEr4Q6P/5+s0Kcfuek76JZN5BYQ4=
+-----END ED25519 CERT-----
+master-key-ed25519 EaQQ8l6LPEXAqCzUyk1PLZ2JvDXXQtFX+yUDx6VFcN4
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:03:31
+fingerprint 3FB0 BD78 27C7 60FE 7F9D D810 FCB1 0322 D63A B4CF
+uptime 150
+bandwidth 1024000 1024000 69292
+extra-info-digest 1BE867DD58712E8D60085369901D549DF083BEB6 QoovmE/iU1OKfkhdT+apjW8CLWwYrQWtCZvfb45vWDc
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBALe0PFzORJZYzF8mInodyGpn5lf9pIlfaNP+xewsJrZN5O2dI7BKztdL
+N+jh8S5bS7szDZgbDKjN7vHkb1dG5j1rwVsLvS9CvKE7lTqG4jRb8xgjuiCanyN4
+hIVUfzE/ljXaszvg5l/IYcpLG81MRqL8LPFjTU9i9G66Old8xED9AgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAMtBWcGn6ynABkT9i9MNIXnrsIix1JkLVWFhA1XmoizyPjaoNhlN22AY
+VwqoE16wH8LINfe96mzNmAYo/DRKfHPGtlwnKLT3dA6lz9paBpym0SldrArBdmnS
+HD5E5uH/tBInlfvanpz7uUwVvwcZ1vGZkde1x53hXX5E1CyNbO4nAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+UfVWqE7/WS4hU2mAnH2BMgI5Hv4wmfypA1J4f7Lri3fCi7zilUPd+/bYVrIPSlMd
+vyxtidBfD6iYmKaJQRN4eTPZp6N9+mnj0ass/9q4gZipzLLJLhIZhBVeV8PpidO3
+Uk2VvMMbjV+P9V/9aYUPpB2TjzZSLMf0y6n5j9jS5ro=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZARGkEPJeizxFwKgs1MpNTy2dibw110LRV/slA8elRXDeACGLBi56aAfR
+fuSevrnvLvEvUGbBT/hxqMgUnrm0VTY+iWlwJY4vx5KQZ+Ev+tgug9V+clmqbUji
+NkAJb4taug0=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key GPvJNTjxtAjJdbf5uH/m6cS0MnUpOqxjVaqSpkrOv2E
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 CfQdq+QHW+ao3A6shtCxgQ0iA+SWH0NvKk9bdCCoj0Z/izEp9MzkIbkAfFVk6IFiDA6DblfdBwaIK/xFwqWbAg
+router-signature
+-----BEGIN SIGNATURE-----
+NvCD52e//2klvMV8maKW+2EylqZeXismcCAi9DmwKunSJlWVf+QhKylLGvcSxmYb
+4RZ7EWxnlAsuUFlHdQV/Y7dsAsQT2vEZtdiav0ef+TQOxnN6l3pRWIb/4lWvEB+h
+sQBrDrdt07Wz38RdiVuQF2yT9DNl4tRMLHh/cE6oyKE=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:10:09
+@source "100.0.0.1"
+router exit2 11.0.0.3 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJAXkR2qsgWfRHfLr/dQlT3BNryy0hvjApH2bYdNMsJMN4AQAgBACmtqv6
+kEHATumBauH8hsJtV1NySF9V/zN0QoknkEOmK9lYUrr8jP8i/1xVHU3T9H6+W0+F
+G7XKYWM/k9KUPtcuETkn2qMKmeKrMyakjvjqMuDkO+4TNX8f/v5GqLJSeQ0=
+-----END ED25519 CERT-----
+master-key-ed25519 prar+pBBwE7pgWrh/IbCbVdTckhfVf8zdEKJJ5BDpis
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:03:31
+fingerprint 4EBB 385C 80A2 CA5D 671E 16F1 C722 FBFB 5F17 6891
+uptime 150
+bandwidth 1024000 1024000 108345
+extra-info-digest 4B81B84434318D2C0FA2DE399EB834BB4BCB24C2 GKCRM/hflGA+p3hkb97eHBahOPQFljb1Wt4S5Gzl99c
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAMB46TlKOQc041Thg+OCo49HbAyYI/wuV+xzbPIDaWdEHKJJd/MA0lqO
+5EWRVT6eABxT5ErWC1GZrpZBzIYE4VrjHDg92l49PV8lvsZsxBgWDoZAniV9mzcK
+SMnEDEmFSHObToKnqv07gFRMLu6jI26RNuVUXC8lUHu61yTG75GTAgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBANDqQ+WoyvPoYH51Z0tUt0LT76NmAC4bmV4sRwnprc1+x3ddq5k3ZlV4
+nnKrBEUr30Lx16QDqm9OHdziLOfEjSzp+6w0Xtvy0IShdEtmWojb/Q3cv2lmuZOr
+1qAMPiFcT4xcOfm7FKJvz9RmpSw7pm2zaWy+XwBZCp6EPgedSwmjAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+IBl6R3euhkve2sY56OQNZwW3JHz0S8zAeQWWBFX7fQd072yK6Fd5aYGu6VjgYjJn
+c2iBZ7Twz63vwxM8ngnQGQFKkZhVg3c+AYgTnrql0EFSlDIQzirB+6SSbyQ7+jOv
+OMdngdk8kjgYFTLdtdaWTRcmRhqJrzLcZtCqqIoHb+w=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 1
+-----BEGIN ED25519 CERT-----
+AQoABAXZAaa2q/qQQcBO6YFq4fyGwm1XU3JIX1X/M3RCiSeQQ6YrAFn/E8x8oL3r
+HNjz7PWZ7/Zhs7pgqIJ7XjXSb20IC8OXXt5bVQEqtDSl38iNQBo1qJa+j6nt2pu4
+4J/JLFshgQI=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key wJwH4+QGtnCkzOBV6FjH/ts2Wdf0xxDnPxTAANkz3h0
+accept *:*
+tunnelled-dir-server
+router-sig-ed25519 pgMQDnDru9eHzDuwEMvfn+dUrxV4yhgAczBjCwSsmjJt3lpKkH0Y+OjnKqvPtQoV/uzeBz2c/JBmp4IBJQAcCg
+router-signature
+-----BEGIN SIGNATURE-----
+rElk8fDNNi1tbFbJVobZxB+yARrT4bawI2Jiguy7RaP16QgSsRAm9L2GEnvmYUcr
+n74uAq7A9fMsxqgWUglywDiRIBd56ZFyMX+hGJ9QuhUoDcqOScemER6g52Cy/97R
+63W/hlQHRFmFCzzv8WAo97S+cClnfbVXMVHyW5GsSEc=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:10:09
+@source "100.0.0.1"
+router relay4 11.0.0.8 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABvq0AW3lQtfrJADcAmeTp8WDTJhXoIoN74pv3vOk42aqxKekAQAgBABZs73o
+8hV3MWt/fB+GOBiFeJ8rLGgxAL6GheptKMZsaUOyHu6HwVMYQtBdmFRcIkkBGafh
+Tm0ud5vMdzXzu0XzZ9AKFU28POxe8Ueat9leZEbaDRQPFMC3P54/Ak44ngY=
+-----END ED25519 CERT-----
+master-key-ed25519 WbO96PIVdzFrf3wfhjgYhXifKyxoMQC+hoXqbSjGbGk
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:03:31
+fingerprint 7073 525D 6A7B 97E4 708C E8B7 12BA F210 49A7 2168
+uptime 150
+bandwidth 1024000 1024000 85372
+extra-info-digest 2AE2F0A8C694B25508BC49B77C43DC4D678CA6F3 NPKHf5YnQ715sKfBesynG+MISz+Npk1OnkixEFoo1j8
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAKdllZTYd2mYdKLjz6sLFQBeVcBmA5HbV/Y0FWTBKfiFZZc84Y33arT/
+wQAkSD/Ccl8dZHRRV4rvWV/CCt1jDhwItzx0VR8AGCulrcdFKzmAk28c+KGEFvyy
+8tm46dkWmoFclX2m1iLwdb9HhgSQ2PcmV9HOeWs5oH3CBeukabPBAgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBALRvS4YLW9b0gK4xEqLgblGbGroxondl5lMrPqEVzASUwsH+R0v5PJrn
+u816y1yITWTznOa8la49CDdeLZbHZ2l1mM2wotF9byQ6U5q+mUrvRukFNoaP8xv+
+itleNVo3nX7Xh3QZjTzfzC7ZqL5cEDQ22fXaUMmeB9B+sO4oBcO5AgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+gJSYFT0c9ElVRUDvZmhjfPlSL+6CPv1c5fYLXKtSek5N+bABg+ldh5IDz6e9gyge
+jI2Ju8d9Bya6iuiAXCG1HlI+1oBXZd9aHY6DhN08WN6OD7hpffghodbeTzI39OKK
+ItKGL3+pxyPwO4HIZ2nu7eVszK0rOAzoZf9aq/2bDgk=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZAVmzvejyFXcxa398H4Y4GIV4nyssaDEAvoaF6m0oxmxpAGtEu7zt8hlU
+7S2J5vQq9mX0lbjeSa0Zz0d6eqSHzYxd3I7i3iFm2PHiJWnEDMGi6gFRbQvGsCz0
+p9Y8dWHQfgU=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key yePzuifG9QwqblX32M8VvIdGAWcg59DXCFU9GwVSXXc
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 9th+mVK2AB38eo297BDKHm7st+8Zra5W9c8sVFPkKs9aoiPVyWOE8vUlTG1Gh+w82uJiv4UP0+HQxClGzfXDCg
+router-signature
+-----BEGIN SIGNATURE-----
+aEm/MAaw/blUzHRZwjfTyXWT7bsHcArh9HbV9uHPmkA8n0OOryDYttFWHly5u9ZD
+mLdsaRh4cF8tw9xqmUPsIj/VPEEa/zS/OM55E+mfuCiVkR9ggUO9vtsktHxbwbcL
+ZnNf/EWNQ5ykPGGysUJgRUAiBJg9hvzRcGv0Fy8JaMQ=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:10:09
+@source "100.0.0.1"
+router 4uthority 100.0.0.1 9111 0 9112
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJAevgPj0ZSHePGaJcJtbf9JdVFAA5qiHIZDd8ShPCDx25AQAgBADCkRAh
+ypZAfsMEFJ9b6YtAxzRXOEWb6998yxT+XqHI5HiXycYqIQyBb0tQY3AyIAhdRziP
+pD75G05TyTtzTUCfuQquKfbeGk+exLyXUidWaBB50G9CQn1xbP9RkJK+cAU=
+-----END ED25519 CERT-----
+master-key-ed25519 wpEQIcqWQH7DBBSfW+mLQMc0VzhFm+vffMsU/l6hyOQ
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:03:47
+fingerprint A52C A5B5 6C64 D864 F6AE 43E5 6F29 ACBD 5706 DDA1
+uptime 225
+bandwidth 1024000 1024000 94609
+extra-info-digest 9C05473B544233EF9499968D187BC4E54B4610BF sdO1wgEGDhfzlD0w1dMAcBL7Ef18sitqnkNLBHVxojM
+caches-extra-info
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBALKXgY48QW6VcZ7Bie6VHC/m2fmQQT1I5lYSzxdhUyyIiJN9VIn0ZBDt
+T15eosgDJj1XkODrLx3tys/djH694q8oPF4SButhykjdmqLMz00AN5vL/h3/bf5h
+eNGdB8qnN/rdb8SLERgLPX7eoZrtvNEmndR3oDSXLqTy2FkRIMaHAgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAMMj/mANiyJvOiPVUulx2RNiyKYJIslDTSw89lInTKcZ1jff27TGekyK
++hXzq0xZ7XA5BAj9kA0vtkjr4NKlgi7zDRTCOwRBIynojdOiaVWiho+y4lxc2adb
+76pLQxpM1+PjNjgoqKEYDWg3qdf7F0e3yoIwr9u2DEVC0FkyQtULAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+X9aQ6LTw9yz9xbIXLVcSvPCoiSJQFkia4Uhe/7aSWeiktVk4sQUfHLbVP4yfV1Bm
+DCd4bBgiXQsZzRG2inRQ7DWhu4if9i4MtihdwSPTuFU/6N9EmsCADEUkTbDvSplv
+32GRvlupJLXyGp1JSeQHrof+MSDyfmEV951rURAXuzc=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 1
+-----BEGIN ED25519 CERT-----
+AQoABAXZAcKRECHKlkB+wwQUn1vpi0DHNFc4RZvr33zLFP5eocjkALj7dEYqBwTr
+2wwUuMXKdAs2xxn6H7PxUzJUnXc9cATfq8fHEFbwxOOc/15YcN/jNAAwrkLzvM2t
+btKCp8ribgQ=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key Hrs7mcdzKPFaQxupvHtAkBe2lWWHznX/JZSMAQlJ9SY
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 xRQXdHm1fB5m+BnvaExtH+GIdjudWZX9reXP0MCgPzR5ik+MV+BHtMcrDfCu2zdvM+HBOWmRpc4Io2OWGfHZAg
+router-signature
+-----BEGIN SIGNATURE-----
+Waf5UMaKz6z1dSrJ24ixIfwZO3JFKSO9N8Q0pRLlTS223QvROdCYtW0K8h3q+D72
+K+XR6fXW1WD9Rm6dqzm/JoUVR5PkuS+AVhuO1I0daCNXWF7EWYgLBNk+OSxijH3a
+8XZF//g8EmmV9tkaPhja4jT2Am/O9NvUI6z9Zw1Ie3Q=
+-----END SIGNATURE-----
+@downloaded-at 2000-01-01 00:10:09
+@source "100.0.0.1"
+router relay2 11.0.0.6 9111 0 0
+identity-ed25519
+-----BEGIN ED25519 CERT-----
+AQQABAYJAcIb76fQVLQRMrVFD215BRWWyQnswj/7nbwW7ugEO70jAQAgBABylqBV
+M7lNZ/EWw1wWKA5Xn+n6wMi/AZ8Zn3+zqi1MXWAESqRDGrZ1gi++vnQZAX/oYdcf
+xbylrgGjEyc1xG09P5Bm+TBdsnS/xUta1qvhkrDibmTX+HeXTz7sQpME0wE=
+-----END ED25519 CERT-----
+master-key-ed25519 cpagVTO5TWfxFsNcFigOV5/p+sDIvwGfGZ9/s6otTF0
+platform Tor 0.4.9.11 on Linux
+proto Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+published 2000-01-01 00:04:32
+fingerprint FF19 7204 099F A0E5 07FA 46D4 1FED 97D3 337B 4BAA
+uptime 211
+bandwidth 1024000 1024000 121031
+extra-info-digest 8B40406645C59DB52FFEE1D6F6D6E43711DC837F Nisgcqtbp8OcGFND+Wcx5PoWCm+Iy3f6JchGS3DSW2g
+onion-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBANhIFnIt07BI5N/YHoB33Vym2bOYxQiEiOFAnC0OAU6WieCyw2TMgYHW
+tTDyAsWRfqbGC8UAEtb4JDVSZONC5zBWxXJENLhC0oMQXSG9jmhsIUe6Cf/CV6fr
+/yBbK+Fq7BQQNHJLWlkRoDo/wpHT8ws3eaK0q4/2CBs9odZmTwy3AgMBAAE=
+-----END RSA PUBLIC KEY-----
+signing-key
+-----BEGIN RSA PUBLIC KEY-----
+MIGJAoGBAJ+UusQi5cj94xqi3gS63ftsxGZATH2kbzG2CpYOT2KD4Jt/Yn6znOaL
+N5/hw4kG8mzP5oXNCUZKbgnxERnIdGKHuVvB+zH63KJWm6CaYkSwIdQyFJTpx7/a
+TUABxouPeDyV2r1JYoKxF5JvBhJLth/BO7r9D135ZJK32l0nLGCdAgMBAAE=
+-----END RSA PUBLIC KEY-----
+onion-key-crosscert
+-----BEGIN CROSSCERT-----
+XPuAaezzd8lAPgOVh9pOr0h5ZuVB3BEMe1Dq+k6N4P9FBYMqOdHElsm04oWAl+6e
+xAPRfatvYcceoLJnQ1pp7YVqYLEds9Z7Da3dvEfYuimmw1UwmqqTleigO5q5JO3Y
+sOEivHeNupevxKY4kEzFLOJ/UqInKi6JYnBIxSnKngc=
+-----END CROSSCERT-----
+ntor-onion-key-crosscert 0
+-----BEGIN ED25519 CERT-----
+AQoABAXZAXKWoFUzuU1n8RbDXBYoDlef6frAyL8Bnxmff7OqLUxdAEHVHqDRBHIa
+oEwOcxLcRIcJ1bH/+tuqHeK7Ls7eN9xZbgAHYg4Os4NY/xyxdh07+vLqUxRD47EU
+h+DnMyETBAY=
+-----END ED25519 CERT-----
+hidden-service-dir
+contact https://github.com/shadow/shadow-plugin-tor/issues
+ntor-onion-key BLE0tslPVRT15mf2NZ5dh2RX+HkyVxLNw93ofv1x0V4
+reject *:*
+tunnelled-dir-server
+router-sig-ed25519 zEcQ7g/6ppt6mXQXzOYcsZnHeGTKCpgQK3pKJLNYJgYbB15MDzUJcraXEUxS5M6NMoFvgFh5wIZq98kdLIDSCA
+router-signature
+-----BEGIN SIGNATURE-----
+jssxuiiLMIgAX7tlao4ilZq4TM9C5TA1Cmy06Gs4xKNrSMgaMfyCTZpzyPahKoDo
+BfumLUg7uw/HPuCPHTlBvTngtHNQxozSmEtWf/m75pdrRLIkh/qzaSjTa8bFVbbS
+dkUkJyssWa24yKVRTZXW5qXtILwOax4BnO2T6s4Pugg=
+-----END SIGNATURE-----

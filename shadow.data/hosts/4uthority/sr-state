@@ -1,0 +1,9 @@
+# Tor shared random state file last generated on 2000-01-01 00:25:00 local time
+# Other times below are in UTC
+# Please *do not* edit this file.
+
+Commit 1 sha3-256 BA3FDA7CE3B41FBF9BB3615BE6ACD28D883E694B AAAAADhtRBaKqQQCve3kwnWoxEUjbEh8xZ2Mxb5sprxQkVRsVAtW0Q== AAAAADhtRBaNLNxRVt+Lqg6FVHRPzl5Ci27xaGdvv4FQpUo7f8pE8Q==
+TorVersion 0.4.9.11
+ValidAfter 2000-01-01 00:30:00
+ValidUntil 2000-01-01 02:00:00
+Version 1

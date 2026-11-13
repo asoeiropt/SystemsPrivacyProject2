@@ -1,0 +1,36 @@
+# Tor state file last generated on 2000-01-01 00:05:04 local time
+# Other times below are in UTC
+# You *do not* need to edit this file.
+
+BWHistoryDirReadEnds 2000-01-02 00:01:00
+BWHistoryDirReadInterval 86400
+BWHistoryDirReadMaxima 0
+BWHistoryDirReadValues 0
+BWHistoryDirWriteEnds 2000-01-02 00:01:00
+BWHistoryDirWriteInterval 86400
+BWHistoryDirWriteMaxima 0
+BWHistoryDirWriteValues 0
+BWHistoryIPv6ReadEnds 2000-01-02 00:01:00
+BWHistoryIPv6ReadInterval 86400
+BWHistoryIPv6ReadMaxima 0
+BWHistoryIPv6ReadValues 0
+BWHistoryIPv6WriteEnds 2000-01-02 00:01:00
+BWHistoryIPv6WriteInterval 86400
+BWHistoryIPv6WriteMaxima 0
+BWHistoryIPv6WriteValues 0
+BWHistoryReadEnds 2000-01-02 00:01:00
+BWHistoryReadInterval 86400
+BWHistoryReadMaxima 68608
+BWHistoryReadValues 1619968
+BWHistoryWriteEnds 2000-01-02 00:01:00
+BWHistoryWriteInterval 86400
+BWHistoryWriteMaxima 68608
+BWHistoryWriteValues 1627136
+Dormant 0
+Guard in=default rsa_id=7073525D6A7B97E4708CE8B712BAF21049A72168 nickname=relay4 sampled_on=1999-12-29T18:55:28 sampled_idx=0 sampled_by=0.4.9.11 listed=1 confirmed_on=1999-12-26T04:37:55 confirmed_idx=1 pb_circ_attempts=4.000000 pb_circ_successes=4.000000 pb_successful_circuits_closed=4.000000
+Guard in=default rsa_id=FF197204099FA0E507FA46D41FED97D3337B4BAA nickname=relay2 sampled_on=1999-12-31T07:25:09 sampled_idx=1 sampled_by=0.4.9.11 listed=1 confirmed_on=1999-12-25T21:45:01 confirmed_idx=0
+Guard in=default rsa_id=3BAEAC8E24C87B4E536484837B67966487A93214 nickname=relay3 sampled_on=1999-12-26T08:30:39 sampled_idx=2 sampled_by=0.4.9.11 listed=1
+LastRotatedOnionKey 2000-01-01 00:01:00
+LastWritten 2000-01-01 00:05:04
+MinutesSinceUserActivity 4
+TorVersion Tor 0.4.9.11

@@ -1,0 +1,68 @@
+network-status-version 3 microdesc
+vote-status consensus
+consensus-method 35
+valid-after 2000-01-01 00:20:00
+fresh-until 2000-01-01 00:25:00
+valid-until 2000-01-01 00:35:00
+voting-delay 20 20
+client-versions 
+server-versions 
+known-flags Authority Exit Fast Guard HSDir NoEdConsensus Running Stable StaleDesc Sybil V2Dir Valid
+recommended-client-protocols Cons=2 Desc=2 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4 HSRend=2 Link=4-5 Microdesc=2 Relay=2-4
+recommended-relay-protocols Cons=2 Desc=2 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=2 Link=4-5 LinkAuth=3 Microdesc=2 Relay=2-4
+required-client-protocols Cons=2 Desc=2 FlowCtrl=1 Link=4 Microdesc=2 Relay=2
+required-relay-protocols Cons=2 Desc=2 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=2 Link=4-5 LinkAuth=3 Microdesc=2 Relay=2-4
+params AuthDirMaxServersPerAddr=0 cc_alg=2
+dir-source 4uthority BA3FDA7CE3B41FBF9BB3615BE6ACD28D883E694B 100.0.0.1 100.0.0.1 9112 9111
+contact https://github.com/shadow/shadow-plugin-tor/issues
+vote-digest D4D6D4C01BF2754862CA63FB1794975298E4574C
+r exit1 CpsbIH/ROm8Rf5XK+jWO7iI08Zo 2038-01-01 00:00:00 11.0.0.2 9111 0
+m JmPdXMzL6eZ4KRIxYZBggPDPiOmr3gMc5B12rNd0QnA
+s Exit Fast HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=107 Unmeasured=1
+r relay3 O66sjiTIe05TZISDe2eWZIepMhQ 2038-01-01 00:00:00 11.0.0.7 9111 0
+m N/vkZd+UoVGVjYDrczaWec6bXFou9UXI3KLSaYTKQnU
+s Fast Guard HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=69 Unmeasured=1
+r relay1 P7C9eCfHYP5/ndgQ/LEDItY6tM8 2038-01-01 00:00:00 11.0.0.5 9111 0
+m hQjQaQBhooLvrPcbI2kYvYo0XWmwgstmEQPOEp3hLs8
+s Fast Guard HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=69 Unmeasured=1
+r exit2 Trs4XICiyl1nHhbxxyL7+18XaJE 2038-01-01 00:00:00 11.0.0.3 9111 0
+m pLRE2miVRap0aBERb+ol5icj7Mc9t3QnCcYwGyk7acM
+s Exit Fast HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=108 Unmeasured=1
+r relay4 cHNSXWp7l+RwjOi3ErryEEmnIWg 2038-01-01 00:00:00 11.0.0.8 9111 0
+m PlrepGn5wHXo2zXhWct2rssDbyp1FGhHQdbIGWbEwNU
+s Fast Guard HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=85 Unmeasured=1
+r 4uthority pSyltWxk2GT2rkPlbymsvVcG3aE 2038-01-01 00:00:00 100.0.0.1 9111 9112
+m PU7UbH9givEu6vpdwuV+8kvqNqS7KrrhLIIGeziE29k
+s Authority Fast HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=94 Unmeasured=1
+r relay2 /xlyBAmfoOUH+kbUH+2X0zN7S6o 2038-01-01 00:00:00 11.0.0.6 9111 0
+m pq/evXceffLIWD5K0fdUt8UKVGlxX4+htPlIMumwH9U
+s Fast Guard HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=121 Unmeasured=1
+directory-footer
+bandwidth-weights Wbd=0 Wbe=0 Wbg=3623 Wbm=10000 Wdb=10000 Web=10000 Wed=10000 Wee=10000 Weg=10000 Wem=10000 Wgb=10000 Wgd=0 Wgg=6377 Wgm=6377 Wmb=10000 Wmd=0 Wme=0 Wmg=3623 Wmm=10000
+directory-signature sha256 BA3FDA7CE3B41FBF9BB3615BE6ACD28D883E694B B6B52D36DA47A014B5CF65A55EDC62C93523DCC3
+-----BEGIN SIGNATURE-----
+blNOeebqylk6ic0ziyXNnkfSWKgJNIUQ3WBofD5Gn0ws889QAV/hA/H+FCmePJvr
+cLGzgymS3M0GSDpOoj8C2gwp7+jPS+oPysULblA18zAUTAN5HJWsKcUm/ygkps/Z
+bvH2XlKCtZnHrt0Uk51/TGo5l3H93J4Mba7XEeSlgKU=
+-----END SIGNATURE-----
