@@ -1,0 +1,48 @@
+{
+  "defenses": {
+    "Undefended (Lab 8)": {
+      "attacker_confidence_pct": 100.0,
+      "latency_ms": 6.7337610000019295,
+      "extra_msgs": 0.0,
+      "detection_ms": null
+    },
+    "Mix Dummies (K=2)": {
+      "attacker_confidence_pct": 33.33333333333333,
+      "latency_ms": 5.638256666694967,
+      "extra_msgs": 2.0,
+      "detection_ms": null
+    },
+    "Mix Dummies (K=4)": {
+      "attacker_confidence_pct": 20.0,
+      "latency_ms": 6.147568666468335,
+      "extra_msgs": 4.0,
+      "detection_ms": null
+    },
+    "Heartbeat Loop": {
+      "attacker_confidence_pct": 0.0,
+      "latency_ms": 7.142535333211224,
+      "extra_msgs": 1.0,
+      "detection_ms": 636.7074243335082
+    },
+    "Combined (K=3+HB)": {
+      "attacker_confidence_pct": 0.0,
+      "latency_ms": 6.474147333544049,
+      "extra_msgs": 1.0,
+      "detection_ms": 589.9922090000777
+    }
+  },
+  "jitter_ms": [
+    0,
+    200,
+    500,
+    900,
+    1300
+  ],
+  "false_alarms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    100.0
+  ]
+}

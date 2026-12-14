@@ -1,0 +1,14 @@
+=== TESTE A: DEFESA MIX-GENERATED DUMMIES (mode=dummies, K=3) ===
+--- MIX LOG ---
+22:55:52  [MIX]  INFO     Mix server listening on 127.0.0.1:9000 (threshold=5, mode=dummies, mix_dummies=3, hb_timeout=1.00s)
+22:55:53  [MIX]  INFO     Waiter registered for recipient=_proxy_ (1 total waiters)
+22:55:53  [MIX]  INFO     Pool: 1/5  (new msg id=eba65085 from=_d0 to=_d0)
+22:55:53  [MIX]  INFO     Pool: 2/5  (new msg id=dba944e7 from=_d1 to=_d1)
+22:55:53  [MIX]  INFO     Pool: 3/5  (new msg id=09bb6958 from=_d2 to=_d2)
+22:55:53  [MIX]  INFO     Pool: 4/5  (new msg id=b6272b8b from=_d3 to=_d3)
+22:55:53  [MIX]  INFO     Pool: 5/5  (new msg id=f4992084 from=alice to=bob)
+22:55:53  [MIX]  INFO     [DEFENSE] Injetados 3 dummies do Mix no batch.
+22:55:53  [MIX]  INFO     *** BATCH #1 FIRED — 8 messages (shuffled order) ***
+--- ATTACK SERVER LOG ---
+
+=== TESTE B: DEFESA HEARTBEAT LOOP (mode=heartbeat, timeout=0.8s) ===

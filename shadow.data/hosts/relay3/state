@@ -21,15 +21,15 @@ BWHistoryIPv6WriteValues 0
 BWHistoryReadEnds 2000-01-02 00:01:00
 BWHistoryReadInterval 86400
 BWHistoryReadMaxima 69632
-BWHistoryReadValues 1387520
+BWHistoryReadValues 1385472
 BWHistoryWriteEnds 2000-01-02 00:01:00
 BWHistoryWriteInterval 86400
 BWHistoryWriteMaxima 69632
-BWHistoryWriteValues 1393664
+BWHistoryWriteValues 1391616
 Dormant 0
-Guard in=default rsa_id=FF197204099FA0E507FA46D41FED97D3337B4BAA nickname=relay2 sampled_on=1999-12-28T07:51:04 sampled_idx=0 sampled_by=0.4.9.11 listed=1 confirmed_on=1999-12-27T08:35:48 confirmed_idx=1 pb_circ_attempts=5.000000 pb_circ_successes=4.000000 pb_successful_circuits_closed=4.000000
-Guard in=default rsa_id=3FB0BD7827C760FE7F9DD810FCB10322D63AB4CF nickname=relay1 sampled_on=1999-12-29T15:58:28 sampled_idx=1 sampled_by=0.4.9.11 listed=1 confirmed_on=1999-12-31T09:45:05 confirmed_idx=0
-Guard in=default rsa_id=7073525D6A7B97E4708CE8B712BAF21049A72168 nickname=relay4 sampled_on=1999-12-22T07:35:08 sampled_idx=2 sampled_by=0.4.9.11 listed=1
+Guard in=default rsa_id=7073525D6A7B97E4708CE8B712BAF21049A72168 nickname=relay4 sampled_on=1999-12-28T07:51:04 sampled_idx=0 sampled_by=0.4.9.11 listed=1 confirmed_on=1999-12-27T12:38:06 confirmed_idx=1 pb_circ_attempts=4.000000 pb_circ_successes=4.000000 pb_successful_circuits_closed=4.000000
+Guard in=default rsa_id=3FB0BD7827C760FE7F9DD810FCB10322D63AB4CF nickname=relay1 sampled_on=1999-12-29T15:58:28 sampled_idx=1 sampled_by=0.4.9.11 listed=1 confirmed_on=1999-12-21T12:41:19 confirmed_idx=0
+Guard in=default rsa_id=FF197204099FA0E507FA46D41FED97D3337B4BAA nickname=relay2 sampled_on=1999-12-22T07:35:08 sampled_idx=2 sampled_by=0.4.9.11 listed=1
 LastRotatedOnionKey 2000-01-01 00:01:00
 LastWritten 2000-01-01 00:04:18
 MinutesSinceUserActivity 3

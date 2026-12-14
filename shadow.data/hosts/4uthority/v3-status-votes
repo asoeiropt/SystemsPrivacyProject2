@@ -58,65 +58,65 @@ mL4FNoCWYWpnVbLptJsdguwTRC8pRWq6Mihe3Anlxl3ONyfE0Rs8Ex9JSsiqd2S7
 oM1nxzzihVTHooSMdxHPSzDCNWYHw/Fd3W3frqUo6kOoW7Oe67xxbrx7AvFpAyAr
 6gzpA7LpPe7Xdo0HSWl04jKTr27aDc4JFepMT1zEYxwH3nPBIRG87etWKI0kB9OG
 -----END SIGNATURE-----
-r exit1 CpsbIH/ROm8Rf5XK+jWO7iI08Zo KADsBEdP/UyimvzCiOrnIXE7ACA 2000-01-01 00:03:32 11.0.0.2 9111 0
-s Exit Fast HSDir Running Stable V2Dir Valid
-v Tor 0.4.9.11
-pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=107 Measured=1024
-p accept 1-65535
-id ed25519 Offlk5dNqMNNoTRJ8JiVO16UAwTLKl4Z06GJMzJpI8o
-stats wfu=1.000000 tk=1593 mtbf=1593
-m 32,33,34,35 sha256=JmPdXMzL6eZ4KRIxYZBggPDPiOmr3gMc5B12rNd0QnA
-r relay3 O66sjiTIe05TZISDe2eWZIepMhQ IUCB0JDw13cIcaunTeXGn7o3iLg 2000-01-01 00:03:31 11.0.0.7 9111 0
-s Fast Guard HSDir Running Stable V2Dir Valid
-v Tor 0.4.9.11
-pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=69 Measured=1024
-p reject 1-65535
-id ed25519 er01Vk9KdOgw8cowq7AW/fX6cvEvkxqytBGkSrpzQS8
-stats wfu=1.000000 tk=1610 mtbf=1610
-m 32,33,34,35 sha256=N/vkZd+UoVGVjYDrczaWec6bXFou9UXI3KLSaYTKQnU
-r relay1 P7C9eCfHYP5/ndgQ/LEDItY6tM8 GLyRmLBd7VYlmOAUAAXtj6y5qgI 2000-01-01 00:03:31 11.0.0.5 9111 0
-s Fast Guard HSDir Running Stable V2Dir Valid
-v Tor 0.4.9.11
-pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=69 Measured=1024
-p reject 1-65535
-id ed25519 EaQQ8l6LPEXAqCzUyk1PLZ2JvDXXQtFX+yUDx6VFcN4
-stats wfu=1.000000 tk=1610 mtbf=1610
-m 32,33,34,35 sha256=hQjQaQBhooLvrPcbI2kYvYo0XWmwgstmEQPOEp3hLs8
-r exit2 Trs4XICiyl1nHhbxxyL7+18XaJE qgSeXcmqvH3HN4irNj0jyhzDO0g 2000-01-01 00:25:31 11.0.0.3 9111 0
+r exit1 CpsbIH/ROm8Rf5XK+jWO7iI08Zo 9Ps0Ju/Q8Nu++KRkBMA+TepTzNM 2000-01-01 00:26:32 11.0.0.1 9111 0
 s Exit Fast HSDir Running Stable V2Dir Valid
 v Tor 0.4.9.11
 pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
 w Bandwidth=218 Measured=1024
 p accept 1-65535
-id ed25519 prar+pBBwE7pgWrh/IbCbVdTckhfVf8zdEKJJ5BDpis
-stats wfu=1.000000 tk=1594 mtbf=1594
-m 32,33,34,35 sha256=pLRE2miVRap0aBERb+ol5icj7Mc9t3QnCcYwGyk7acM
-r relay4 cHNSXWp7l+RwjOi3ErryEEmnIWg dYmOWzz/chKO6fe//RElEVTQoc0 2000-01-01 00:03:31 11.0.0.8 9111 0
+id ed25519 Offlk5dNqMNNoTRJ8JiVO16UAwTLKl4Z06GJMzJpI8o
+stats wfu=1.000000 tk=1593 mtbf=1593
+m 32,33,34,35 sha256=JmPdXMzL6eZ4KRIxYZBggPDPiOmr3gMc5B12rNd0QnA
+r relay3 O66sjiTIe05TZISDe2eWZIepMhQ p1eTcu+7JQ8Vc1Y+SZluJqLsWpg 2000-01-01 00:25:31 11.0.0.6 9111 0
 s Fast Guard HSDir Running Stable V2Dir Valid
 v Tor 0.4.9.11
 pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=85 Measured=1024
+w Bandwidth=299 Measured=1024
+p reject 1-65535
+id ed25519 er01Vk9KdOgw8cowq7AW/fX6cvEvkxqytBGkSrpzQS8
+stats wfu=1.000000 tk=1610 mtbf=1610
+m 32,33,34,35 sha256=N/vkZd+UoVGVjYDrczaWec6bXFou9UXI3KLSaYTKQnU
+r relay1 P7C9eCfHYP5/ndgQ/LEDItY6tM8 sKwwCAoPzHbx0SAEGtkekiJ9oBA 2000-01-01 00:25:31 11.0.0.4 9111 0
+s Fast Guard HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=325 Measured=1024
+p reject 1-65535
+id ed25519 EaQQ8l6LPEXAqCzUyk1PLZ2JvDXXQtFX+yUDx6VFcN4
+stats wfu=1.000000 tk=1610 mtbf=1610
+m 32,33,34,35 sha256=hQjQaQBhooLvrPcbI2kYvYo0XWmwgstmEQPOEp3hLs8
+r exit2 Trs4XICiyl1nHhbxxyL7+18XaJE OCVFEMNw3CGnOhzJff2XNJa2bmw 2000-01-01 00:25:31 11.0.0.2 9111 0
+s Exit Fast HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=744 Measured=1024
+p accept 1-65535
+id ed25519 prar+pBBwE7pgWrh/IbCbVdTckhfVf8zdEKJJ5BDpis
+stats wfu=1.000000 tk=1594 mtbf=1594
+m 32,33,34,35 sha256=pLRE2miVRap0aBERb+ol5icj7Mc9t3QnCcYwGyk7acM
+r relay4 cHNSXWp7l+RwjOi3ErryEEmnIWg KS+nc1MXiMxKXepO670WBIOctjQ 2000-01-01 00:25:31 11.0.0.7 9111 0
+s Fast Guard HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=288 Measured=1024
 p reject 1-65535
 id ed25519 WbO96PIVdzFrf3wfhjgYhXifKyxoMQC+hoXqbSjGbGk
 stats wfu=1.000000 tk=1610 mtbf=1610
 m 32,33,34,35 sha256=PlrepGn5wHXo2zXhWct2rssDbyp1FGhHQdbIGWbEwNU
-r 4uthority pSyltWxk2GT2rkPlbymsvVcG3aE vldJzwg+SctD3/LYwKu+oNr3yQg 2000-01-01 00:03:47 100.0.0.1 9111 9112
+r 4uthority pSyltWxk2GT2rkPlbymsvVcG3aE 5gGOfW92aoZGAQ7AvUR87RfKidU 2000-01-01 00:25:47 100.0.0.1 9111 9112
 s Authority Fast HSDir Running Stable V2Dir Valid
 v Tor 0.4.9.11
 pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=94 MeasuredButAuthority=1024
+w Bandwidth=288 MeasuredButAuthority=1024
 p reject 1-65535
 id ed25519 wpEQIcqWQH7DBBSfW+mLQMc0VzhFm+vffMsU/l6hyOQ
 stats wfu=0.000000 tk=0 mtbf=0
 m 32,33,34,35 sha256=PU7UbH9givEu6vpdwuV+8kvqNqS7KrrhLIIGeziE29k
-r relay2 /xlyBAmfoOUH+kbUH+2X0zN7S6o SVdWQJ+DRx0PKwb81dLuVs9M8nE 2000-01-01 00:04:32 11.0.0.6 9111 0
+r relay2 /xlyBAmfoOUH+kbUH+2X0zN7S6o V2vXF+JvZ1OGP5eGHBYkG+nHXIc 2000-01-01 00:25:32 11.0.0.5 9111 0
 s Fast Guard HSDir Running Stable V2Dir Valid
 v Tor 0.4.9.11
 pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=121 Measured=1024
+w Bandwidth=738 Measured=1024
 p reject 1-65535
 id ed25519 cpagVTO5TWfxFsNcFigOV5/p+sDIvwGfGZ9/s6otTF0
 stats wfu=1.000000 tk=1609 mtbf=1609
@@ -124,7 +124,7 @@ m 32,33,34,35 sha256=pq/evXceffLIWD5K0fdUt8UKVGlxX4+htPlIMumwH9U
 directory-footer
 directory-signature BA3FDA7CE3B41FBF9BB3615BE6ACD28D883E694B B6B52D36DA47A014B5CF65A55EDC62C93523DCC3
 -----BEGIN SIGNATURE-----
-nV1enpbyFNfD/u/CAueDeMca+Rf/Umji91x0hH7jGv8vLoOQF3UFQF/Kjm4bJU60
-eretZc5ReQZwxOp1T8uayFTp0DWRqRAa5qS9Cv+Vc6kXNrv++cdJUj0Oa4mNTyjZ
-qz9DyQnxZp+DVKS41Hjy1qkxoNsLxO7ZyhKMm9eC+0U=
+SufVoHqePzWml2xg9aqSgrDTPtJbvqop4Wsvl2awF8OjGnI1UGAj6CUCQmMCrN8y
+HdD0W6/qW77dhOlKoDmnTjMZCYn4lVrvDd4GQTNoHX1mFWf7jWXFY1qIZ0+t82n+
+qbZyEf+a2b+Qy3apeWXo2fHMivaiB0aadiHRe49Rcfo=
 -----END SIGNATURE-----

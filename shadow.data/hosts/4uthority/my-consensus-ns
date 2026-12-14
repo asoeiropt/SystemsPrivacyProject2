@@ -15,48 +15,48 @@ required-relay-protocols Cons=2 Desc=2 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4
 params AuthDirMaxServersPerAddr=0 cc_alg=2
 dir-source 4uthority BA3FDA7CE3B41FBF9BB3615BE6ACD28D883E694B 100.0.0.1 100.0.0.1 9112 9111
 contact https://github.com/shadow/shadow-plugin-tor/issues
-vote-digest 8EAF524500E7186E95AEEE9FAF4587A41E012658
-r exit1 CpsbIH/ROm8Rf5XK+jWO7iI08Zo KADsBEdP/UyimvzCiOrnIXE7ACA 2000-01-01 00:03:32 11.0.0.2 9111 0
-s Exit Fast HSDir Running Stable V2Dir Valid
-v Tor 0.4.9.11
-pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=107 Unmeasured=1
-p accept 1-65535
-r relay3 O66sjiTIe05TZISDe2eWZIepMhQ IUCB0JDw13cIcaunTeXGn7o3iLg 2000-01-01 00:03:31 11.0.0.7 9111 0
-s Fast Guard HSDir Running Stable V2Dir Valid
-v Tor 0.4.9.11
-pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=69 Unmeasured=1
-p reject 1-65535
-r relay1 P7C9eCfHYP5/ndgQ/LEDItY6tM8 GLyRmLBd7VYlmOAUAAXtj6y5qgI 2000-01-01 00:03:31 11.0.0.5 9111 0
-s Fast Guard HSDir Running Stable V2Dir Valid
-v Tor 0.4.9.11
-pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=69 Unmeasured=1
-p reject 1-65535
-r exit2 Trs4XICiyl1nHhbxxyL7+18XaJE qgSeXcmqvH3HN4irNj0jyhzDO0g 2000-01-01 00:25:31 11.0.0.3 9111 0
+vote-digest FB3A202C2AC8C6A30AFC4055C7596DB74F43C79E
+r exit1 CpsbIH/ROm8Rf5XK+jWO7iI08Zo 9Ps0Ju/Q8Nu++KRkBMA+TepTzNM 2000-01-01 00:26:32 11.0.0.1 9111 0
 s Exit Fast HSDir Running Stable V2Dir Valid
 v Tor 0.4.9.11
 pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
 w Bandwidth=218 Unmeasured=1
 p accept 1-65535
-r relay4 cHNSXWp7l+RwjOi3ErryEEmnIWg dYmOWzz/chKO6fe//RElEVTQoc0 2000-01-01 00:03:31 11.0.0.8 9111 0
+r relay3 O66sjiTIe05TZISDe2eWZIepMhQ p1eTcu+7JQ8Vc1Y+SZluJqLsWpg 2000-01-01 00:25:31 11.0.0.6 9111 0
 s Fast Guard HSDir Running Stable V2Dir Valid
 v Tor 0.4.9.11
 pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=85 Unmeasured=1
+w Bandwidth=299 Unmeasured=1
 p reject 1-65535
-r 4uthority pSyltWxk2GT2rkPlbymsvVcG3aE vldJzwg+SctD3/LYwKu+oNr3yQg 2000-01-01 00:03:47 100.0.0.1 9111 9112
+r relay1 P7C9eCfHYP5/ndgQ/LEDItY6tM8 sKwwCAoPzHbx0SAEGtkekiJ9oBA 2000-01-01 00:25:31 11.0.0.4 9111 0
+s Fast Guard HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=325 Unmeasured=1
+p reject 1-65535
+r exit2 Trs4XICiyl1nHhbxxyL7+18XaJE OCVFEMNw3CGnOhzJff2XNJa2bmw 2000-01-01 00:25:31 11.0.0.2 9111 0
+s Exit Fast HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=744 Unmeasured=1
+p accept 1-65535
+r relay4 cHNSXWp7l+RwjOi3ErryEEmnIWg KS+nc1MXiMxKXepO670WBIOctjQ 2000-01-01 00:25:31 11.0.0.7 9111 0
+s Fast Guard HSDir Running Stable V2Dir Valid
+v Tor 0.4.9.11
+pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
+w Bandwidth=288 Unmeasured=1
+p reject 1-65535
+r 4uthority pSyltWxk2GT2rkPlbymsvVcG3aE 5gGOfW92aoZGAQ7AvUR87RfKidU 2000-01-01 00:25:47 100.0.0.1 9111 9112
 s Authority Fast HSDir Running Stable V2Dir Valid
 v Tor 0.4.9.11
 pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=94 Unmeasured=1
+w Bandwidth=288 Unmeasured=1
 p reject 1-65535
-r relay2 /xlyBAmfoOUH+kbUH+2X0zN7S6o SVdWQJ+DRx0PKwb81dLuVs9M8nE 2000-01-01 00:04:32 11.0.0.6 9111 0
+r relay2 /xlyBAmfoOUH+kbUH+2X0zN7S6o V2vXF+JvZ1OGP5eGHBYkG+nHXIc 2000-01-01 00:25:32 11.0.0.5 9111 0
 s Fast Guard HSDir Running Stable V2Dir Valid
 v Tor 0.4.9.11
 pr Conflux=1 Cons=1-2 Desc=1-4 DirCache=2 FlowCtrl=1-2 HSDir=2 HSIntro=4-5 HSRend=1-2 Link=3-5 LinkAuth=3 Microdesc=1-3 Padding=2 Relay=2-6
-w Bandwidth=121 Unmeasured=1
+w Bandwidth=738 Unmeasured=1
 p reject 1-65535
 directory-footer
-bandwidth-weights Wbd=3333 Wbe=2168 Wbg=2599 Wbm=10000 Wdb=10000 Web=10000 Wed=3333 Wee=7832 Weg=3333 Wem=7832 Wgb=10000 Wgd=3333 Wgg=7401 Wgm=7401 Wmb=10000 Wmd=3333 Wme=2168 Wmg=2599 Wmm=10000
+bandwidth-weights Wbd=0 Wbe=0 Wbg=4124 Wbm=10000 Wdb=10000 Web=10000 Wed=10000 Wee=10000 Weg=10000 Wem=10000 Wgb=10000 Wgd=0 Wgg=5876 Wgm=5876 Wmb=10000 Wmd=0 Wme=0 Wmg=4124 Wmm=10000

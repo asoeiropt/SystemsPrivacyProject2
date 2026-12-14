@@ -1,6 +1,6 @@
 @downloaded-at 2000-01-01 00:03:03
 @source "100.0.0.1"
-router exit1 11.0.0.2 9111 0 0
+router exit1 11.0.0.1 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABAYJAU5w7PVjkAdtENLcQbmsXFrV2tTUeg/TLio/6AmpM+J9AQAgBAA59+WT
@@ -44,16 +44,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key LkoRqLktUp8SScCR4WNL6uNXzM6AFZadu0rAlHLtqQ4
 accept *:*
 tunnelled-dir-server
-router-sig-ed25519 lWqjTAHe4fZA7h6NT6nyEbbYG4dGi3UOchBQECbE1Oxrkk8deAF2fwDYfqHjEU/SshxJ0GSjICNWonzrzHeqCQ
+router-sig-ed25519 TE46MF2DF8+zkvDrU7YPODf/lP66piJlwf7M/yj7V5Rm2ruaDqWFnCe1zITj0NGtgznAwNcjU6cTn5yC5/l3DA
 router-signature
 -----BEGIN SIGNATURE-----
-xc/tJnXNuAT4qN0ZcTZCC95V3UHN3ov6q0hCeUWEJGAtM/VM4BnbEs1D+BsCVlNZ
-UxamuB5oJDXUaanKzPELjnmeexekV4mpPxwWZ9skJJ/iw1e40WghuXxpS0TEBW0N
-WBSo9R8KlQgGstRyNm2B/MPVotRLxVKri7mDe5PtrkA=
+MJUHLmMM3LvwW7xPmWfbC8tIYjtou5sESTgRTueFcVNTmbxdmjMfSPQUAWY7mICC
+jljmGvWaY4WbcULW7zaGYQjS2PLepnqw58ZVvivfNmTgtfkOVk9yvwgMJTDFKkdu
+megN1FJaVqGGXCcuo5gJaDXE+Sn5fczI8Xez0NWBJqc=
 -----END SIGNATURE-----
 @downloaded-at 2000-01-01 00:03:03
 @source "100.0.0.1"
-router relay3 11.0.0.7 9111 0 0
+router relay3 11.0.0.6 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABvq0AYOKPmccmdpjzTRI4L+DNydmQXb42uUJSp62Olty9cwcAQAgBAB6vTVW
@@ -97,16 +97,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key 87Qi09RLyBWKE85kt6+C8mJBm92626qdXubj2w+29AM
 reject *:*
 tunnelled-dir-server
-router-sig-ed25519 YzSleFq09ZW1eYo3TR0kCS68JbuXPGAklouIAk78mCpUhP4UR/lL+McNqi8eVjS+LOrEhxCrtVL4wGcNDUoTDg
+router-sig-ed25519 1nB1J3ItkLdmMKqDCsND8g1hWu51M312LY7o4NJCRUzcuKPtpULM6PQ7he0wWvOScVFenUFGYmJC6rO8jn+gBA
 router-signature
 -----BEGIN SIGNATURE-----
-Hk6hDlkcPYb3UEGBrs/eWJ7wHRZuep/t5JQfey7JYYdn+07r3xneT6YwRSYcdrkV
-0FTHlnQozrp+7zuz69QnKjGhS42AxOFYIvG+HaiLk+gL7eyowRZSBrLo00E7tfJm
-qLBnLbjyP1Jr96ZHkdUk3EON9BRZzBMZ9Bx2FgmI3jk=
+MGWM0kB+IDaM9JYQ8NUkLJtXwgbPNeABGGr2V0+ccy73zbW9i25D1lYTfsMCaSa6
+t+KpQ4etw4bGEiafz0MjcsgjF/R7/mSiO/sZAjGfXdy/b9mZfCmh1lfhFZruoW1Y
+A7sLPezUtIPGXA01XRKz4CK00OyhltR3YtZXZZlCwBY=
 -----END SIGNATURE-----
 @downloaded-at 2000-01-01 00:03:03
 @source "100.0.0.1"
-router relay1 11.0.0.5 9111 0 0
+router relay1 11.0.0.4 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABAYJARFBYXQy+HGPP2+NQFb3NHXYvDjrWXe9dttdAfRKtRcrAQAgBAARpBDy
@@ -150,16 +150,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key GPvJNTjxtAjJdbf5uH/m6cS0MnUpOqxjVaqSpkrOv2E
 reject *:*
 tunnelled-dir-server
-router-sig-ed25519 HRy9VRW19+4fnOR6AVHZfMnHFc7/yn5Ybz5HiDKXtJU7LUTml2KeQEVpjNO0g6tGVhWzkPbe6QQ6DXECY0IbDw
+router-sig-ed25519 t/i8z/6FsSn757I3O9cGLaql2B7ipaeDGde3fWBvv5ctTcriGdSDgZ2aw9tuD/CWjOLb4qFnZVEyV8YJKlaLAQ
 router-signature
 -----BEGIN SIGNATURE-----
-hNf1SU4RSBJHvrdG8CKtZ1E47jTrSlXBFkRphXxH7aWWy22tUfkhRpzEqy7XyLY2
-wgy0JAO3ThkgAZRP6FVx6QqXfwjdcZTMosR230m1NnJdaabT89PqXlCwMKjmZ0tk
-+DG8Ols/aBchpKM10zZmRiadIoltJ+/MwPTsSNcq4lE=
+NpANLl+ESaObXBrFP5Mv6O/H3DiBJOBjFqvCEUZ1UP/cNfT/wB0M9kSi1yzCCV/B
+80DKczB6EkRUTJB2ISvBL+s1d/Psq9vx7OOspoXIzNPIMH6BKjqR44S7I3yT1f/t
+c6muo7i/l1A3WjIdXdVzAT1C+OM/QlDZKZukZrSsdcI=
 -----END SIGNATURE-----
 @downloaded-at 2000-01-01 00:03:03
 @source "100.0.0.1"
-router exit2 11.0.0.3 9111 0 0
+router exit2 11.0.0.2 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABAYJAXkR2qsgWfRHfLr/dQlT3BNryy0hvjApH2bYdNMsJMN4AQAgBACmtqv6
@@ -203,16 +203,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key wJwH4+QGtnCkzOBV6FjH/ts2Wdf0xxDnPxTAANkz3h0
 accept *:*
 tunnelled-dir-server
-router-sig-ed25519 8ygW6nNVZiEvvw86XFcJw+J5HgBH+KLm8t4rxj5X85eHTE8pboG+zzJ/oUArBOwevHyvofAsi6phI2+PToGjBw
+router-sig-ed25519 gCExQORa62wI3nBS1Yg6yY6LuCRckh2/sL8lO8rXL0cywI5KJ06jbgMShRwAg4ebEuH2SR7IkjRzrifRHDP3Dw
 router-signature
 -----BEGIN SIGNATURE-----
-B7vjjCJOYmNm+Rv6TpHeqUcxfJUks52qpK/+ILWvQkny1iy0YC20PZPwO0d5XoV+
-3li8dBkaeO9QKrHNrq/5EigN+50iof4AlkwKz3u+8X2aWELaHQDsUUCs+NSi1Fhd
-dw1Wubgbx8TDd/4x2aD4AvTOLbo2JNbSCGYPajMqfCU=
+hYZQskxmkfQhL7xofkhN8K3xWyC8lqNtgi6Yl8EwVDsjuL/kCBQwmJpPy9y31OXm
+3czWa/YAIGMifke2JBYeP7gmRN0nerG4y86w9O6utxa+7i4HJpGVw7l6oaQpD7XB
+CcpMcG95WgDB+PZ51eir6J5RbrnMIEwfYK0WYdEVv4o=
 -----END SIGNATURE-----
 @downloaded-at 2000-01-01 00:03:03
 @source "100.0.0.1"
-router relay4 11.0.0.8 9111 0 0
+router relay4 11.0.0.7 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABvq0AW3lQtfrJADcAmeTp8WDTJhXoIoN74pv3vOk42aqxKekAQAgBABZs73o
@@ -256,16 +256,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key yePzuifG9QwqblX32M8VvIdGAWcg59DXCFU9GwVSXXc
 reject *:*
 tunnelled-dir-server
-router-sig-ed25519 k1XFpjB8rnb4wyNzysQw/x8kgpr1pgnyu1mr3UZTmNW5YHeVkH9yDXQ4SAi8Cjb44mHVUhFuyBrWrnsHaR19Cg
+router-sig-ed25519 I404WkGeeE59HqPRpDtzAquhlX/OmE6jzsJaYAG4uIB2dHhv0NTgcqAhMM0VuJy0Jd9JOfPcNotkeB70YkyEBA
 router-signature
 -----BEGIN SIGNATURE-----
-RWGAMpqQyMTyHhrBTjN/8C30HNLE7HO9QpBdzhHQMh2zHRz/MtKA3WqQ5lZSkmiD
-ll7R4QzOO9jVgGjMzxknaelv32zMfzAsNaJUdiXswOYT4LRhNdMUOT1ImDmtIhyV
-GUsLi0i7FMyrheGovUgnkccE7qjxVLdm2l9EhTKas44=
+HnZPVMRvJad9LC0xtiY8aZjJSw/ZauyxBeL/v1TvxaqPeX7KqQrcb8ChdctOSDpM
+VVXQo4/5ae0k237lmUvnaNFSYK21S54NNv/x+5B06FJ+4L4dHn8srb0E8MpAfMZB
+99uDpddheSCJynDOPz8Tv7m+CxKhr2wLi17qgb+oozo=
 -----END SIGNATURE-----
 @downloaded-at 2000-01-01 00:03:03
 @source "100.0.0.1"
-router relay2 11.0.0.6 9111 0 0
+router relay2 11.0.0.5 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABAYJAcIb76fQVLQRMrVFD215BRWWyQnswj/7nbwW7ugEO70jAQAgBABylqBV
@@ -309,12 +309,12 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key BLE0tslPVRT15mf2NZ5dh2RX+HkyVxLNw93ofv1x0V4
 reject *:*
 tunnelled-dir-server
-router-sig-ed25519 W9S1PixPjaELTqWsjp/6GkLuQWUQSSIuM+5jT00/BBWCRl+eFPCTxJYe64k8Hj7/OWZ1AcIW0TrSTUZI0LGIAg
+router-sig-ed25519 MEEl8kCMiRw/xJ2A5weAu/sl27RgoVEZ8RMkrNQTZ8qxUtbQ/qogfXe9UmXMKY/C0bJz+n4V4102QGsoeQhlCg
 router-signature
 -----BEGIN SIGNATURE-----
-EsaA+kzbG4rOxKkeuYQTT75JdlFJQhkLVHTmSWBBMOLxvzjVuBD62CPurTHMq4EQ
-YTvahTC+hyGLT1DGce9iUXd7Uq+DGEocnj63q3vJgggVP/unt/fZVoaREv5TdRhf
-u3oJvSBSEIwBbnbnkap3zmkXcOru9f94lbPjtuPrbcw=
+PoJTla3NkU0iq03TEA1pzyVthFAEYlAo1LR/qnG0M9gSqfXAXfsiSzvInBMiorNb
+U6qHer+8zbwjHHSgNKf4BERI/H+ZrVDPKqdyIXMPuwFZ/+KSEE8ApQZbh2f6DUzX
+d5xd8Uz8cLWhir9JkhrzeK5PGez5fthKEE+x57WFKGY=
 -----END SIGNATURE-----
 @downloaded-at 2000-01-01 00:03:03
 @source "100.0.0.1"
@@ -370,9 +370,9 @@ P7Yr+M6BxcxXgfYjKqIUF3FuRL5wSJIEsss1rRCK0n8mIT/r8HtEB3ZEb7qgKVWY
 lxh4iB0eJTvPCigzE3WDgtzcx/XlpCbl4zuhkwG/9kfRkSNX5ceycixo3pxS00sx
 4jeqer3Y5VOrISdTwYG5hhSe+E/k6pV4erOcHnWVclE=
 -----END SIGNATURE-----
-@downloaded-at 2000-01-01 00:08:54
+@downloaded-at 2000-01-01 00:06:00
 @source "100.0.0.1"
-router relay3 11.0.0.7 9111 0 0
+router relay3 11.0.0.6 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABvq0AYOKPmccmdpjzTRI4L+DNydmQXb42uUJSp62Olty9cwcAQAgBAB6vTVW
@@ -416,16 +416,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key 87Qi09RLyBWKE85kt6+C8mJBm92626qdXubj2w+29AM
 reject *:*
 tunnelled-dir-server
-router-sig-ed25519 joHxnRhROalElIV+PP7O6s9p6S7nb9IbBToRQ3gMGMT763XZTsu3geZbcsxalB418PHKfnYv2TwFe/sulvC0Ag
+router-sig-ed25519 MGfAI9p1A0xjfx3LIh6V+E6+IkSBjLUsOXC7XiVoqSXxEfkKO2Rf2Bmd37o2rFEjkUvSu4XYLisycjYngy0pBQ
 router-signature
 -----BEGIN SIGNATURE-----
-uAhMm7egJCSXYYBOFEN15WqLSEptmbmlKoeOxCvsjKWV3YfQTPNCUgnV/WxWkut+
-ekP+9QyH0Tb19iAr7uiSESMnvRjXIwbQP1iNb652DpSjK2hI4xDpOHLPWgTlm6sY
-ZNDUOSltgb+vEqh8wHcGqdzpP9wS5NZqUSpEFAwccVM=
+jmpjZ+0Rag5BlzqsbKhTfHHrMYh9xMatsZAS1k6ZGZGLgKdvKEo6M3eTEzCsXMRd
+EE9PdrQaImuh8X3kWer75sL51vm7OofNilwUmJXfGKbCkyVu1pxYc6mL12pXdyTa
+Dfflp8/DIAHf7gKG0x8NVL7ME9bXhfdMGOvXQ27O3VA=
 -----END SIGNATURE-----
-@downloaded-at 2000-01-01 00:08:54
+@downloaded-at 2000-01-01 00:06:00
 @source "100.0.0.1"
-router relay1 11.0.0.5 9111 0 0
+router relay1 11.0.0.4 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABAYJARFBYXQy+HGPP2+NQFb3NHXYvDjrWXe9dttdAfRKtRcrAQAgBAARpBDy
@@ -469,16 +469,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key GPvJNTjxtAjJdbf5uH/m6cS0MnUpOqxjVaqSpkrOv2E
 reject *:*
 tunnelled-dir-server
-router-sig-ed25519 CfQdq+QHW+ao3A6shtCxgQ0iA+SWH0NvKk9bdCCoj0Z/izEp9MzkIbkAfFVk6IFiDA6DblfdBwaIK/xFwqWbAg
+router-sig-ed25519 obW8jW2x9Co3xUwQM0F5vp8ryY8O8zNDSdS8MdhB/dM/1VVL4Tg2EYZtSCGzIWAtJ2HbmXf57Wl8HYA7aMDYAw
 router-signature
 -----BEGIN SIGNATURE-----
-NvCD52e//2klvMV8maKW+2EylqZeXismcCAi9DmwKunSJlWVf+QhKylLGvcSxmYb
-4RZ7EWxnlAsuUFlHdQV/Y7dsAsQT2vEZtdiav0ef+TQOxnN6l3pRWIb/4lWvEB+h
-sQBrDrdt07Wz38RdiVuQF2yT9DNl4tRMLHh/cE6oyKE=
+uOh5HxHGCXM6hZck7Dds85O0V3i044Cnxwz/mt1xbarf/17OVM0W5DBwKf9PvfnC
+K6CdUFr7a3ApRMMWDvSgr6t3ah4kny0xaTjM4zi03+4SL61HDdgNw3nZ3eJjoBhq
+FFAI6Q0bVfI4hXFePGPpqCCqjuJdnuCXWymnlisY4XU=
 -----END SIGNATURE-----
-@downloaded-at 2000-01-01 00:08:54
+@downloaded-at 2000-01-01 00:06:00
 @source "100.0.0.1"
-router exit2 11.0.0.3 9111 0 0
+router exit2 11.0.0.2 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABAYJAXkR2qsgWfRHfLr/dQlT3BNryy0hvjApH2bYdNMsJMN4AQAgBACmtqv6
@@ -522,16 +522,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key wJwH4+QGtnCkzOBV6FjH/ts2Wdf0xxDnPxTAANkz3h0
 accept *:*
 tunnelled-dir-server
-router-sig-ed25519 pgMQDnDru9eHzDuwEMvfn+dUrxV4yhgAczBjCwSsmjJt3lpKkH0Y+OjnKqvPtQoV/uzeBz2c/JBmp4IBJQAcCg
+router-sig-ed25519 lOP0aWUINkDqJzCnhxlK2rq4SJ5XUkxU15hP5/tFfR1VR5KKjsoaeRkEGBwQUzp48exuQD+tpm5fmeuvGRuIAg
 router-signature
 -----BEGIN SIGNATURE-----
-rElk8fDNNi1tbFbJVobZxB+yARrT4bawI2Jiguy7RaP16QgSsRAm9L2GEnvmYUcr
-n74uAq7A9fMsxqgWUglywDiRIBd56ZFyMX+hGJ9QuhUoDcqOScemER6g52Cy/97R
-63W/hlQHRFmFCzzv8WAo97S+cClnfbVXMVHyW5GsSEc=
+J5JwZk4yJwJhL4wGZNbt1EdYswfZAmjIaDlIEQX3NoHkqw5NlKL9CIAt7pG42pqD
+Vp9ayYG1F3gTsRJUh5eTtFN+3Zax7Ovot0WYLymxzkw+mHA1Iz0kRW6s0JTCNjOU
+wcUW+VOJeLFGFEFjWStE5fTFTlig9gSDDyYzFdEu7sU=
 -----END SIGNATURE-----
-@downloaded-at 2000-01-01 00:08:54
+@downloaded-at 2000-01-01 00:06:00
 @source "100.0.0.1"
-router relay4 11.0.0.8 9111 0 0
+router relay4 11.0.0.7 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABvq0AW3lQtfrJADcAmeTp8WDTJhXoIoN74pv3vOk42aqxKekAQAgBABZs73o
@@ -575,16 +575,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key yePzuifG9QwqblX32M8VvIdGAWcg59DXCFU9GwVSXXc
 reject *:*
 tunnelled-dir-server
-router-sig-ed25519 9th+mVK2AB38eo297BDKHm7st+8Zra5W9c8sVFPkKs9aoiPVyWOE8vUlTG1Gh+w82uJiv4UP0+HQxClGzfXDCg
+router-sig-ed25519 1jmWddST3wcuKbNqcPP5sk/wOyqTnGD7sy/wLABx/AzlanXI7pLB1vslCUtCZPNWohtp1FLP+iy0wboTekl/AA
 router-signature
 -----BEGIN SIGNATURE-----
-aEm/MAaw/blUzHRZwjfTyXWT7bsHcArh9HbV9uHPmkA8n0OOryDYttFWHly5u9ZD
-mLdsaRh4cF8tw9xqmUPsIj/VPEEa/zS/OM55E+mfuCiVkR9ggUO9vtsktHxbwbcL
-ZnNf/EWNQ5ykPGGysUJgRUAiBJg9hvzRcGv0Fy8JaMQ=
+a8VI4lH28lN6rkhW3jyg8CB0xPb7d2Qycm1y6Q3nBcFF1RFECFd/myUWi+TyviO0
+DCcFniFaNPRcyzxCNvgkyn//ELzyh4gVuWgRrzuj6GMw5a9wp5O+ix6DU3Hbcln+
+ZGeotG5vXjPA9LNEEf4pwbij2SGQnY6wnOWTADwh0AA=
 -----END SIGNATURE-----
-@downloaded-at 2000-01-01 00:08:54
+@downloaded-at 2000-01-01 00:06:00
 @source "100.0.0.1"
-router relay2 11.0.0.6 9111 0 0
+router relay2 11.0.0.5 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABAYJAcIb76fQVLQRMrVFD215BRWWyQnswj/7nbwW7ugEO70jAQAgBABylqBV
@@ -628,16 +628,16 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key BLE0tslPVRT15mf2NZ5dh2RX+HkyVxLNw93ofv1x0V4
 reject *:*
 tunnelled-dir-server
-router-sig-ed25519 6bh9eOigmKyWvqsZ8EVJpVMG7g76eP8Lrp30HElW34rjX7/K3LyycOWbgu1YOrZDcwkaETvP/90X37jaAO78AA
+router-sig-ed25519 Df7xhgn8G3N4ViCOrhN6gk92jnB1RA4e4UyXeLnosMYUw/S9Y9lc/Tal6DcPZzC1WNsaT8GKIcWhSsgf19IIAg
 router-signature
 -----BEGIN SIGNATURE-----
-bV0eaI7cxSXh17P/psjrRpdNY2+567KzXfhUQt9/Y5vgyzZDrnJzkAOAtHX2+6P3
-vq/rxMZPMUIk+3ykYSGGjzS6cXECbK13SBlbGNitJVpNjx03HBqoSbJtvbNRRQXo
-/YIAPZ4cbAc3l5mmPSwKH1QrxIEMQqnebxgUkjRiDSY=
+KvVSgfAhqpsMZCbBNXFabuIyQgwXQddvgKuMh71lFswmhJLVmWoyiOBPEG9J+rGV
+vNbj7gEtIiw5wQXdgIRroOsPDHRELXMuKYc4euzGXSiNCTBXDsTNrGFjJsR7OBAq
+kmsNKP/82INJaQ58wJP96YDtzCWBs1WBGZ0wgAcSo5E=
 -----END SIGNATURE-----
-@downloaded-at 2000-01-01 00:08:54
+@downloaded-at 2000-01-01 00:06:00
 @source "100.0.0.1"
-router exit1 11.0.0.2 9111 0 0
+router exit1 11.0.0.1 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABAYJAU5w7PVjkAdtENLcQbmsXFrV2tTUeg/TLio/6AmpM+J9AQAgBAA59+WT
@@ -681,14 +681,14 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key LkoRqLktUp8SScCR4WNL6uNXzM6AFZadu0rAlHLtqQ4
 accept *:*
 tunnelled-dir-server
-router-sig-ed25519 udQBJww51r2rWkTQTI7YbLRci+4ICCaM95llpe+gntJnaB9/HpG+8OZQXprfF3ShXMpcFNcuajIWxme8mMyrDw
+router-sig-ed25519 mwtZijZv2OLOMOKIxwxCgJVlDwRCoF61MLFsU8ugD52Dkcn2WBnW0woxheWw3WFWWv5CgaMQEB2tY9B01GPkCg
 router-signature
 -----BEGIN SIGNATURE-----
-TZjHrcQwLoRMQr+C/dSYmjmrtFRGTXf64qVemoe0AE9/pTktyI1I80Vyyh6bwi7i
-KMIE2vCXWYrtofTkFsH5/PerGYZTSkKBNiniGjGEBk+UEAIeV+Zg0Aq9DuUXzNTr
-ArFBCpx0by/B+xkS3ZNmoprFUCQ863IgsKvgPQZa7/Y=
+QjJmnNeERVRKpokIKyV8TnWmdLbTPksF8Ua7YAULdysc/83qZE9ZYwpA0RK1JrOM
+tWv78zRBmw/X+Mt6INsbTv6MOnHRJcqw/J61EnjMJJTZsfOwXq98zAdE+rbuSmfv
+WowPAvqxJ7o/Imbfmr8xG0h5t4zAHlA3Pl/f2GKIFz8=
 -----END SIGNATURE-----
-@downloaded-at 2000-01-01 00:08:54
+@downloaded-at 2000-01-01 00:06:00
 @source "100.0.0.1"
 router 4uthority 100.0.0.1 9111 0 9112
 identity-ed25519
@@ -742,9 +742,9 @@ Waf5UMaKz6z1dSrJ24ixIfwZO3JFKSO9N8Q0pRLlTS223QvROdCYtW0K8h3q+D72
 K+XR6fXW1WD9Rm6dqzm/JoUVR5PkuS+AVhuO1I0daCNXWF7EWYgLBNk+OSxijH3a
 8XZF//g8EmmV9tkaPhja4jT2Am/O9NvUI6z9Zw1Ie3Q=
 -----END SIGNATURE-----
-@downloaded-at 2000-01-01 00:10:01
+@downloaded-at 2000-01-01 00:10:56
 @source "100.0.0.1"
-router relay2 11.0.0.6 9111 0 0
+router relay2 11.0.0.5 9111 0 0
 identity-ed25519
 -----BEGIN ED25519 CERT-----
 AQQABAYJAcIb76fQVLQRMrVFD215BRWWyQnswj/7nbwW7ugEO70jAQAgBABylqBV
@@ -788,10 +788,10 @@ contact https://github.com/shadow/shadow-plugin-tor/issues
 ntor-onion-key BLE0tslPVRT15mf2NZ5dh2RX+HkyVxLNw93ofv1x0V4
 reject *:*
 tunnelled-dir-server
-router-sig-ed25519 zEcQ7g/6ppt6mXQXzOYcsZnHeGTKCpgQK3pKJLNYJgYbB15MDzUJcraXEUxS5M6NMoFvgFh5wIZq98kdLIDSCA
+router-sig-ed25519 6Rge7YdQP0T32u73tYwqHIxY2mFEfWVpAvXnu0vQN9qtyVxV3oUpaOH/R+2QL6YFGPbF32V8qxHIgYZE2zIhBg
 router-signature
 -----BEGIN SIGNATURE-----
-jssxuiiLMIgAX7tlao4ilZq4TM9C5TA1Cmy06Gs4xKNrSMgaMfyCTZpzyPahKoDo
-BfumLUg7uw/HPuCPHTlBvTngtHNQxozSmEtWf/m75pdrRLIkh/qzaSjTa8bFVbbS
-dkUkJyssWa24yKVRTZXW5qXtILwOax4BnO2T6s4Pugg=
+O12m7jwBs7SxNK4KFTxV5HhpTObkSdEYW+7mSr6S0HjcI+ghw9vbN1zACYXp+gFz
+xXpKqGOwVdHYYm3SaubwjcRxC1LTCi1cf9oula6PJm63YLOXyrye5iDQuCHY+aDl
+OdwzhvVrTRXR4WFisMqiz9EFZwo0jbLLNwlKaf7d2Tc=
 -----END SIGNATURE-----

@@ -24,7 +24,7 @@ network:
           source 0
           target 0
           latency "50 ms"
-          jitter "0 ms"
+          jitter "5 ms"
           packet_loss 0.0
         ]
       ]
@@ -73,25 +73,6 @@ hosts:
       log_level: null
       pcap_enabled: false
       pcap_capture_size: 65535 B
-  client:
-    network_node_id: 0
-    processes:
-    - path: tgen
-      args: ../../../conf/tgen.client.graphml.xml
-      environment:
-        OPENBLAS_NUM_THREADS: '1'
-      start_time: 600 sec
-      shutdown_time: null
-      shutdown_signal: SIGTERM
-      expected_final_state:
-        exited: 0
-    ip_addr: null
-    bandwidth_down: null
-    bandwidth_up: null
-    host_options:
-      log_level: null
-      pcap_enabled: false
-      pcap_capture_size: 65535 B
   exit1:
     network_node_id: 0
     processes:
@@ -130,7 +111,47 @@ hosts:
     network_node_id: 0
     processes:
     - path: tgen
-      args: ../../../conf/tgen.server.graphml.xml
+      args: ../../../conf/tgen.server.1.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.server.2.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.server.3.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.server.4.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.server.5.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.server.6.graphml.xml
       environment:
         OPENBLAS_NUM_THREADS: '1'
       start_time: 1 sec
@@ -212,21 +233,151 @@ hosts:
       log_level: null
       pcap_enabled: false
       pcap_capture_size: 65535 B
-  torclient:
+  torclient1:
     network_node_id: 0
     processes:
     - path: tor
-      args: --Address torclient --Nickname torclient --defaults-torrc torrc-defaults -f torrc
+      args: --Address torclient1 --Nickname torclient1 --defaults-torrc torrc-defaults -f torrc
       environment: {}
       start_time: 900 sec
       shutdown_time: null
       shutdown_signal: SIGTERM
       expected_final_state: running
     - path: tgen
-      args: ../../../conf/tgen.torclient.graphml.xml
+      args: ../../../conf/tgen.torclient.1.graphml.xml
       environment:
         OPENBLAS_NUM_THREADS: '1'
       start_time: 1500 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state:
+        exited: 0
+    ip_addr: null
+    bandwidth_down: null
+    bandwidth_up: null
+    host_options:
+      log_level: null
+      pcap_enabled: true
+      pcap_capture_size: 65535 B
+  torclient2:
+    network_node_id: 0
+    processes:
+    - path: tor
+      args: --Address torclient2 --Nickname torclient2 --defaults-torrc torrc-defaults -f torrc
+      environment: {}
+      start_time: 900 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.torclient.2.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1503 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state:
+        exited: 0
+    ip_addr: null
+    bandwidth_down: null
+    bandwidth_up: null
+    host_options:
+      log_level: null
+      pcap_enabled: true
+      pcap_capture_size: 65535 B
+  torclient3:
+    network_node_id: 0
+    processes:
+    - path: tor
+      args: --Address torclient3 --Nickname torclient3 --defaults-torrc torrc-defaults -f torrc
+      environment: {}
+      start_time: 900 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.torclient.3.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1506 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state:
+        exited: 0
+    ip_addr: null
+    bandwidth_down: null
+    bandwidth_up: null
+    host_options:
+      log_level: null
+      pcap_enabled: true
+      pcap_capture_size: 65535 B
+  torclient4:
+    network_node_id: 0
+    processes:
+    - path: tor
+      args: --Address torclient4 --Nickname torclient4 --defaults-torrc torrc-defaults -f torrc
+      environment: {}
+      start_time: 900 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.torclient.4.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1509 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state:
+        exited: 0
+    ip_addr: null
+    bandwidth_down: null
+    bandwidth_up: null
+    host_options:
+      log_level: null
+      pcap_enabled: true
+      pcap_capture_size: 65535 B
+  torclient5:
+    network_node_id: 0
+    processes:
+    - path: tor
+      args: --Address torclient5 --Nickname torclient5 --defaults-torrc torrc-defaults -f torrc
+      environment: {}
+      start_time: 900 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.torclient.5.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1512 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state:
+        exited: 0
+    ip_addr: null
+    bandwidth_down: null
+    bandwidth_up: null
+    host_options:
+      log_level: null
+      pcap_enabled: true
+      pcap_capture_size: 65535 B
+  torclient6:
+    network_node_id: 0
+    processes:
+    - path: tor
+      args: --Address torclient6 --Nickname torclient6 --defaults-torrc torrc-defaults -f torrc
+      environment: {}
+      start_time: 900 sec
+      shutdown_time: null
+      shutdown_signal: SIGTERM
+      expected_final_state: running
+    - path: tgen
+      args: ../../../conf/tgen.torclient.6.graphml.xml
+      environment:
+        OPENBLAS_NUM_THREADS: '1'
+      start_time: 1515 sec
       shutdown_time: null
       shutdown_signal: SIGTERM
       expected_final_state:

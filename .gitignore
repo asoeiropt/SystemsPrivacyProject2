@@ -1,0 +1,7 @@
+shadow.data/
+shadow.data.template/
+__pycache__/
+*.log
+*.zip
+/*.pcap
+.github/
