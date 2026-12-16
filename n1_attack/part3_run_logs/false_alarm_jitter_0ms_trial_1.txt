@@ -1,0 +1,42 @@
+False-alarm trial: jitter_max=0.00s, trial=1/5
+14:25:05  [MIX]  INFO     Mix server listening on 127.0.0.1:19100 (threshold=5, mode=heartbeat, mix_dummies=3, hb_timeout=0.80s)
+14:25:05  [PROXY]  INFO     Proxy listening on 127.0.0.1:19101
+14:25:05  [PROXY]  INFO     Forwarding to mix at 127.0.0.1:19100
+14:25:05  [PROXY]  INFO     Attack server at http://127.0.0.1:19999
+14:25:05  [PROXY]  INFO     Waiting for connections…
+14:25:05  [PROXY]  INFO     Batch listener registered with mix
+14:25:05  [MIX]  INFO     Waiter registered for recipient=_proxy_ (1 total waiters)
+[HB-SENDER] Loop ativo a cada 0.25s via proxy 127.0.0.1:19101
+14:25:06  [PROXY]  INFO     INTERCEPT  from='eve'  to='carol'
+14:25:06  [PROXY]  INFO     \u2192 FORWARD  from='eve'
+14:25:06  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=eve) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (eve->carol, nonce=dac5d0...)
+14:25:06  [PROXY]  INFO     INTERCEPT  from='carol'  to='eve'
+14:25:06  [PROXY]  INFO     \u2192 FORWARD  from='carol'
+14:25:06  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=carol) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (carol->eve, nonce=bedbac...)
+14:25:06  [PROXY]  INFO     INTERCEPT  from='bob'  to='carol'
+14:25:06  [PROXY]  INFO     \u2192 FORWARD  from='bob'
+14:25:06  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=bob) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (bob->carol, nonce=c95ef8...)
+14:25:07  [PROXY]  INFO     INTERCEPT  from='carol'  to='bob'
+14:25:07  [PROXY]  INFO     \u2192 FORWARD  from='carol'
+14:25:07  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=carol) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (carol->bob, nonce=40fe06...)
+14:25:07  [PROXY]  INFO     INTERCEPT  from='bob'  to='eve'
+14:25:07  [PROXY]  INFO     \u2192 FORWARD  from='bob'
+14:25:07  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=bob) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (bob->eve, nonce=6ec01a...)
+14:25:07  [PROXY]  INFO     INTERCEPT  from='eve'  to='carol'
+14:25:07  [PROXY]  INFO     \u2192 FORWARD  from='eve'
+14:25:07  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=eve) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (eve->carol, nonce=c4e8b2...)
+14:25:07  [PROXY]  INFO     INTERCEPT  from='eve'  to='dave'
+14:25:07  [PROXY]  INFO     \u2192 FORWARD  from='eve'
+14:25:07  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=eve) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (eve->dave, nonce=a646b3...)
+14:25:08  [PROXY]  INFO     INTERCEPT  from='eve'  to='dave'
+14:25:08  [PROXY]  INFO     \u2192 FORWARD  from='eve'
+14:25:08  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=eve) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (eve->dave, nonce=3f6bf6...)
+Observed false alarm: False

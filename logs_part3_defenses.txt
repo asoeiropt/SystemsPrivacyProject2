@@ -1,14 +1,30 @@
-=== TESTE A: DEFESA MIX-GENERATED DUMMIES (mode=dummies, K=3) ===
---- MIX LOG ---
-22:55:52  [MIX]  INFO     Mix server listening on 127.0.0.1:9000 (threshold=5, mode=dummies, mix_dummies=3, hb_timeout=1.00s)
-22:55:53  [MIX]  INFO     Waiter registered for recipient=_proxy_ (1 total waiters)
-22:55:53  [MIX]  INFO     Pool: 1/5  (new msg id=eba65085 from=_d0 to=_d0)
-22:55:53  [MIX]  INFO     Pool: 2/5  (new msg id=dba944e7 from=_d1 to=_d1)
-22:55:53  [MIX]  INFO     Pool: 3/5  (new msg id=09bb6958 from=_d2 to=_d2)
-22:55:53  [MIX]  INFO     Pool: 4/5  (new msg id=b6272b8b from=_d3 to=_d3)
-22:55:53  [MIX]  INFO     Pool: 5/5  (new msg id=f4992084 from=alice to=bob)
-22:55:53  [MIX]  INFO     [DEFENSE] Injetados 3 dummies do Mix no batch.
-22:55:53  [MIX]  INFO     *** BATCH #1 FIRED — 8 messages (shuffled order) ***
---- ATTACK SERVER LOG ---
+Part 3 defense evaluation
+Run date: 2026-12-16
+Threshold: 5
+Attack trials: 3 per configuration
+Heartbeat false-alarm trials: 5 per jitter value
 
-=== TESTE B: DEFESA HEARTBEAT LOOP (mode=heartbeat, timeout=0.8s) ===
+Results (see n1_attack/part3_results.json and n1_attack/part3_defense_results.png):
+- Undefended: 1 candidate after subtracting the attacker's four known messages; unique identification in 3/3 trials.
+- Mix dummies, K=2: 3 candidates; unique identification in 0/3 trials; estimated uniform-guess probability 33.3%.
+- Mix dummies, K=4: 5 candidates; unique identification in 0/3 trials; estimated uniform-guess probability 20.0%.
+- Heartbeat: attack detected in 3/3 trials; mean detection time 636 ms; no batch fired during the measured attack window.
+- Combined, K=3 plus heartbeat: attack detected in 3/3 trials; mean detection time 739 ms; no batch fired during the measured attack window.
+
+Heartbeat false alarms (5 trials at each maximum injected delay):
+- 0 ms: 0/5
+- 200 ms: 0/5
+- 500 ms: 0/5
+- 900 ms: 0/5
+- 1300 ms: 1/5
+
+Representative captured component logs:
+- Baseline: n1_attack/part3_run_logs/undefended_k0_trial_1.txt
+- Mix dummies K=2: n1_attack/part3_run_logs/dummies_k2_trial_1.txt
+- Mix dummies K=4: n1_attack/part3_run_logs/dummies_k4_trial_1.txt
+- Heartbeat: n1_attack/part3_run_logs/heartbeat_k0_trial_1.txt
+- Combined: n1_attack/part3_run_logs/both_k3_trial_1.txt
+- False alarm, 0 ms: n1_attack/part3_run_logs/false_alarm_jitter_0ms_trial_1.txt
+- False alarm, 1300 ms: n1_attack/part3_run_logs/false_alarm_jitter_1300ms_trial_1.txt
+
+The proxy-facing batch uses anonymous sender/recipient fields and fresh opaque bodies. The attack server remains unchanged. Candidate guess probabilities assume a uniform guess among the remaining candidates; they are not measured repeated-guess success rates. The listed files are representative logs; running the evaluator regenerates logs for every trial.

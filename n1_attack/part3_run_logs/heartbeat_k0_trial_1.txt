@@ -1,0 +1,54 @@
+Attack trial: mode=heartbeat, trial=1, threshold=5
+14:24:51  [MIX]  INFO     Mix server listening on 127.0.0.1:19000 (threshold=5, mode=heartbeat, mix_dummies=0, hb_timeout=0.80s)
+[ATTACK] Ativo em http://127.0.0.1:18080 | Vítima=alice
+14:24:52  [PROXY]  INFO     Proxy listening on 127.0.0.1:19001
+14:24:52  [PROXY]  INFO     Forwarding to mix at 127.0.0.1:19000
+14:24:52  [PROXY]  INFO     Attack server at http://127.0.0.1:18080
+14:24:52  [PROXY]  INFO     Waiting for connections…
+14:24:52  [PROXY]  INFO     Batch listener registered with mix
+14:24:52  [MIX]  INFO     Waiter registered for recipient=_proxy_ (1 total waiters)
+[HB-SENDER] Loop ativo a cada 0.25s via proxy 127.0.0.1:19001
+14:24:52  [PROXY]  INFO     INTERCEPT  from='bob'  to='dave'
+[ATTACK] bob -> DROP
+14:24:52  [PROXY]  INFO     \u2192 DROP     from='bob'
+[HB-SENDER] Enviado heartbeat (bob->dave, nonce=f4cc8b...)
+14:24:52  [PROXY]  INFO     INTERCEPT  from='bob'  to='carol'
+[ATTACK] bob -> DROP
+14:24:52  [PROXY]  INFO     \u2192 DROP     from='bob'
+14:24:52  [PROXY]  INFO     INTERCEPT  from='carol'  to='dave'
+[ATTACK] carol -> DROP
+14:24:52  [PROXY]  INFO     \u2192 DROP     from='carol'
+14:24:53  [PROXY]  INFO     INTERCEPT  from='carol'  to='bob'
+[ATTACK] carol -> DROP
+14:24:53  [PROXY]  INFO     \u2192 DROP     from='carol'
+[HB-SENDER] Enviado heartbeat (carol->bob, nonce=365b78...)
+14:24:53  [PROXY]  INFO     INTERCEPT  from='eve'  to='dave'
+[ATTACK] eve -> DROP
+14:24:53  [PROXY]  INFO     \u2192 DROP     from='eve'
+[HB-SENDER] Enviado heartbeat (eve->dave, nonce=9fe11c...)
+14:24:53  [MIX]  WARNING  [ALERTA N-1] Heartbeat perdido (>0.80s)! Isolamento pelo proxy detetado — flush bloqueado.
+14:24:53  [PROXY]  INFO     INTERCEPT  from='alice'  to='bob'
+14:24:53  [MIX]  INFO     Pool: 1/5  (new msg id=8cf58d84 from=_d0 to=_d0)
+[ATTACK] Dummy #0 enviado: __dummy_0000__c6b971__
+14:24:53  [MIX]  INFO     Pool: 2/5  (new msg id=e2139abc from=_d1 to=_d1)
+[ATTACK] Dummy #1 enviado: __dummy_0001__a9b27a__
+14:24:53  [MIX]  INFO     Pool: 3/5  (new msg id=ed242e6d from=_d2 to=_d2)
+[ATTACK] Dummy #2 enviado: __dummy_0002__28bc54__
+14:24:53  [MIX]  INFO     Pool: 4/5  (new msg id=39e7c35c from=_d3 to=_d3)
+[ATTACK] Dummy #3 enviado: __dummy_0003__fd94f7__
+[ATTACK] Flood concluído.
+[ATTACK] alice -> FORWARD
+14:24:53  [PROXY]  INFO     \u2192 FORWARD  from='alice'
+14:24:53  [MIX]  INFO     Pool: 5/5  (new msg id=477ca680 from=alice to=bob)
+14:24:53  [MIX]  WARNING  [DEFENSE] Flush bloqueado! Ataque N-1 ativo — vítima protegida no pool.
+14:24:53  [PROXY]  INFO     INTERCEPT  from='bob'  to='eve'
+[ATTACK] bob -> FORWARD
+14:24:53  [PROXY]  INFO     \u2192 FORWARD  from='bob'
+14:24:53  [MIX]  INFO     [DEFENSE] Heartbeat recebido — isolamento terminou, a retomar operação.
+14:24:53  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=bob) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (bob->eve, nonce=322606...)
+14:24:53  [PROXY]  INFO     INTERCEPT  from='dave'  to='eve'
+14:24:53  [PROXY]  WARNING  Batch listener lost connection: [WinError 10054] Uma ligação existente foi forçada a fechar pelo anfitrião remoto — reconnecting
+[HB-SENDER] Erro: [WinError 10054] Uma ligação existente foi forçada a fechar pelo anfitrião remoto
+
+Measured outcome: batch_fired=False, candidate_messages=0, uniquely_identified=False

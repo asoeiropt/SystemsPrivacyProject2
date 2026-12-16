@@ -1,0 +1,27 @@
+False-alarm trial: jitter_max=1.30s, trial=1/5
+14:26:03  [MIX]  INFO     Mix server listening on 127.0.0.1:19100 (threshold=5, mode=heartbeat, mix_dummies=3, hb_timeout=0.80s)
+14:26:03  [PROXY]  INFO     Proxy listening on 127.0.0.1:19101
+14:26:03  [PROXY]  INFO     Forwarding to mix at 127.0.0.1:19100
+14:26:03  [PROXY]  INFO     Attack server at http://127.0.0.1:19999
+14:26:03  [PROXY]  INFO     Waiting for connections…
+14:26:03  [PROXY]  INFO     Batch listener registered with mix
+14:26:03  [MIX]  INFO     Waiter registered for recipient=_proxy_ (1 total waiters)
+[HB-SENDER] Loop ativo a cada 0.25s via proxy 127.0.0.1:19101
+14:26:04  [PROXY]  INFO     INTERCEPT  from='dave'  to='bob'
+14:26:04  [PROXY]  INFO     \u2192 FORWARD  from='dave'
+14:26:04  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=dave) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (dave->bob, nonce=8d5c1b...)
+14:26:04  [PROXY]  INFO     INTERCEPT  from='eve'  to='carol'
+14:26:04  [PROXY]  INFO     \u2192 FORWARD  from='eve'
+14:26:04  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=eve) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (eve->carol, nonce=95b902...)
+14:26:05  [PROXY]  INFO     INTERCEPT  from='eve'  to='carol'
+14:26:05  [PROXY]  INFO     \u2192 FORWARD  from='eve'
+14:26:05  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=eve) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (eve->carol, nonce=f1337f...)
+14:26:05  [PROXY]  INFO     INTERCEPT  from='dave'  to='bob'
+14:26:05  [PROXY]  INFO     \u2192 FORWARD  from='dave'
+14:26:05  [MIX]  INFO     [HEARTBEAT] Loop recebido com sucesso (from=dave) — canal íntegro.
+[HB-SENDER] Enviado heartbeat (dave->bob, nonce=88789f...)
+Observed false alarm: False
+14:26:06  [PROXY]  WARNING  Batch listener lost connection: [WinError 10054] Uma ligação existente foi forçada a fechar pelo anfitrião remoto — reconnecting

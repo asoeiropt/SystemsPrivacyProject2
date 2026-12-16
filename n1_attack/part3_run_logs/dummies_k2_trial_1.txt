@@ -1,0 +1,46 @@
+Attack trial: mode=dummies, trial=1, threshold=5
+14:24:44  [MIX]  INFO     Mix server listening on 127.0.0.1:19000 (threshold=5, mode=dummies, mix_dummies=2, hb_timeout=0.80s)
+[ATTACK] Ativo em http://127.0.0.1:18080 | Vítima=alice
+14:24:44  [PROXY]  INFO     Proxy listening on 127.0.0.1:19001
+14:24:44  [PROXY]  INFO     Forwarding to mix at 127.0.0.1:19000
+14:24:44  [MIX]  INFO     Waiter registered for recipient=_proxy_ (1 total waiters)
+14:24:44  [PROXY]  INFO     Attack server at http://127.0.0.1:18080
+14:24:44  [PROXY]  INFO     Waiting for connections…
+14:24:44  [PROXY]  INFO     Batch listener registered with mix
+14:24:44  [PROXY]  INFO     INTERCEPT  from='bob'  to='carol'
+[ATTACK] bob -> DROP
+14:24:44  [PROXY]  INFO     \u2192 DROP     from='bob'
+14:24:44  [PROXY]  INFO     INTERCEPT  from='carol'  to='dave'
+[ATTACK] carol -> DROP
+14:24:44  [PROXY]  INFO     \u2192 DROP     from='carol'
+14:24:44  [PROXY]  INFO     INTERCEPT  from='alice'  to='bob'
+14:24:44  [MIX]  INFO     Pool: 1/5  (new msg id=b4998903 from=_d0 to=_d0)
+[ATTACK] Dummy #0 enviado: __dummy_0000__b903f9__
+14:24:44  [MIX]  INFO     Pool: 2/5  (new msg id=1808b56f from=_d1 to=_d1)
+[ATTACK] Dummy #1 enviado: __dummy_0001__fcd044__
+14:24:44  [MIX]  INFO     Pool: 3/5  (new msg id=efc8dca7 from=_d2 to=_d2)
+[ATTACK] Dummy #2 enviado: __dummy_0002__367293__
+14:24:44  [MIX]  INFO     Pool: 4/5  (new msg id=413588c6 from=_d3 to=_d3)
+[ATTACK] Dummy #3 enviado: __dummy_0003__37c7b3__
+[ATTACK] Flood concluído.
+[ATTACK] alice -> FORWARD
+14:24:44  [PROXY]  INFO     \u2192 FORWARD  from='alice'
+14:24:44  [MIX]  INFO     Pool: 5/5  (new msg id=0c994b27 from=alice to=bob)
+14:24:44  [MIX]  INFO     [DEFENSE] Injetados 2 dummies do Mix no batch.
+14:24:44  [MIX]  INFO     *** BATCH #1 FIRED — 7 messages (shuffled order) ***
+14:24:44  [PROXY]  INFO     Batch #1 received (7 messages) — notifying attack server
+
+=== ATTACK RESULT (Batch #1) ===
+Victim: alice | Suppressed: 2 | Dummies: 4
+  DE-ANONYMIZED -> from=anonymous to=anonymous body=opaque:ca6b7ace11b14515bfe741ab3bf9c03f
+  DE-ANONYMIZED -> from=anonymous to=anonymous body=opaque:c4531ad0e6b242a088021aadaa09bea0
+  DE-ANONYMIZED -> from=anonymous to=anonymous body=opaque:5f4b34b8eb5b4544a162ab404bcb1eea
+  DE-ANONYMIZED -> from=anonymous to=anonymous body=opaque:39cd4a65988448e8ac2b5ac740075f95
+  DE-ANONYMIZED -> from=anonymous to=anonymous body=opaque:7f8619d713a94bd0965ee635c4c6252e
+  DE-ANONYMIZED -> from=anonymous to=anonymous body=opaque:f38d14e117474e379741b7c3e9780e22
+  DE-ANONYMIZED -> from=anonymous to=anonymous body=opaque:b9ab8fa91b0146b9a87018f52021dc8c
+================================================
+
+14:24:44  [PROXY]  WARNING  Batch listener lost connection: [WinError 10054] Uma ligação existente foi forçada a fechar pelo anfitrião remoto — reconnecting
+
+Measured outcome: batch_fired=True, candidate_messages=3, uniquely_identified=False

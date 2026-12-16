@@ -173,7 +173,24 @@ class ThresholdMix:
         still_waiting = []
         for sock, recipient in self.waiting_clients:
             try:
-                payload = json.dumps({"type": "batch", "messages": batch}) + "\n"
+                # The proxy's batch listener is the adversary's view of the
+                # mix output. Hide linkable fields on that path and replace
+                # bodies with fresh tokens so ingress bodies cannot be matched
+                # directly to the shuffled batch. Receivers still get the
+                # original messages and can decode their own deliveries.
+                visible_batch = batch
+                if recipient == "_proxy_":
+                    visible_batch = [
+                        {
+                            **message,
+                            "from": "anonymous",
+                            "to": "anonymous",
+                            "body": f"opaque:{uuid.uuid4().hex}",
+                        }
+                        for message in batch
+                    ]
+
+                payload = json.dumps({"type": "batch", "messages": visible_batch}) + "\n"
                 sock.sendall(payload.encode())
                 still_waiting.append((sock, recipient))
             except OSError:
